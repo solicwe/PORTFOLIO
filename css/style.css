@@ -162,3 +162,4 @@ strong { color: var(--ink); font-weight: 600; }
     body { background: white; }
 }
 @media (max-width: 720px) { .intro-role { font-size: 0.78rem; } }
+.footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
