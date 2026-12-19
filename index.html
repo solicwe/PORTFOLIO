@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Sorawit Padungkul - Computer Engineering Student Portfolio">
+    <meta name="description" content="Sorawit Padungkul, Computer Engineering student at Srinakharinwirot University. Projects in AI, healthcare and web apps, each with a live demo.">
     <meta name="author" content="Sorawit Padungkul">
     <meta name="keywords" content="Computer Engineering, Portfolio, Web Development, React, Python">
-    <title>Portfolio</title>
+    <title>Sorawit Padungkul &middot; Computer Engineering</title>
     <link rel="icon" type="image/png" href="pictures/Myself.jpg">
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,10 +23,11 @@
     <!-- Navigation -->
     <nav class="navbar" role="navigation">
         <div class="nav-container">
-            <a href="#home" class="nav-logo" aria-label="Home">PORTFOLIO</a>
+            <a href="#home" class="nav-logo" aria-label="Home">Sorawit P.</a>
             <ul class="nav-menu">
                 <li><a href="#home" class="nav-link active">Home</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#projects" class="nav-link">Work</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
                 <li><a href="#activities" class="nav-link">Activities</a></li>
                 <li><a href="#skills" class="nav-link">Skills</a></li>
                 <li><a href="#education" class="nav-link">Education</a></li>
@@ -52,108 +53,123 @@
                 <span class="title-line">Padungkul</span>
             </h1>
             <p class="hero-subtitle">Computer Engineering Student</p>
-            <p class="hero-location">Srinakharinwirot University</p>
-            
+            <p class="hero-location">Srinakharinwirot University, class of 2027</p>
+            <p class="hero-intro">I build software people can open and try: an ICU early-warning model, a maintenance assistant from my internship, and a strategy game for phones.</p>
+            <p class="hero-links">
+                <a href="#projects">See the work</a>
+                <a href="https://github.com/solicwe" target="_blank" rel="noopener">GitHub</a>
+                <a href="mailto:prem25.sorawit@gmail.com">Email</a>
+            </p>
         </div>
     </section>
 
-    <!-- Projects Section -->
+    <!-- Selected Work -->
     <section id="projects" class="section">
         <div class="section-container">
-            <h2 class="section-title">Featured Projects</h2>
-            <div class="projects-grid">
-                
-                <!-- SepsisLens -->
-                <article class="project-card">
-
-                    <h3>SepsisLens</h3>
-                    <p class="project-role">Python • XGBoost • Streamlit</p>
-                    <p class="project-date">Sep - Nov 2026</p>
-                    <p class="project-desc">ICU sepsis early-warning prototype with per-alert explanations (TreeSHAP), SIRS and qSOFA scores beside the model, and an audit log. Hourly AUROC 0.80 on a held-out test split; limits on other data sources are reported in the README. Research prototype, not for clinical use.</p>
-                    <div class="project-tags">
-                        <span class="tag">Python</span>
-                        <span class="tag">XGBoost</span>
-                        <span class="tag">SHAP</span>
-                        <span class="tag">Streamlit</span>
-                        <span class="tag">Healthcare AI</span>
+            <h2 class="section-title">Selected Work</h2>
+            <div class="projects-grid work-grid">
+                <article class="project-card work-card">
+                    <a href="https://sepsislens-zfvypsxu5ndedth8zoxhdh.streamlit.app" class="work-shot" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                        <img src="pictures/work/sepsislens.jpg" alt="SepsisLens ward view with sepsis risk per patient" width="960" height="600" loading="lazy">
+                    </a>
+                    <div class="work-body">
+                        <h3>SepsisLens</h3>
+                        <p class="project-role">Python &bull; XGBoost &bull; SHAP &bull; Streamlit</p>
+                        <p class="project-date">Sep &ndash; Nov 2026</p>
+                        <p class="project-desc">ICU sepsis early-warning prototype. It replays ICU records hour by hour through an XGBoost model, explains each alert with SHAP and shows SIRS and qSOFA beside it. Hourly AUROC 0.80 on 8,068 held-out patients; the README reports where it does not transfer to other hospitals.</p>
+                        <p class="work-role"><strong>Team of 2.</strong> Research prototype, not for clinical use.</p>
+                        <div class="work-links">
+                            <a href="https://sepsislens-zfvypsxu5ndedth8zoxhdh.streamlit.app" class="project-link" target="_blank" rel="noopener">Live demo &rarr;</a>
+                            <a href="https://github.com/solicwe/SepsisLens" class="project-link" target="_blank" rel="noopener">Source &rarr;</a>
+                        </div>
                     </div>
-                    <a href="https://sepsislens-zfvypsxu5ndedth8zoxhdh.streamlit.app" class="project-link" target="_blank" rel="noopener">Live demo →</a>
-                    <a href="https://github.com/solicwe/SepsisLens" class="project-link" target="_blank" rel="noopener">GitHub →</a>
                 </article>
-
-                <!-- Maintenance AI Chatbot -->
-                <article class="project-card">
-
-                    <h3>Maintenance AI Chatbot</h3>
-                    <p class="project-role">Python • FastAPI • RAG</p>
-                    <p class="project-date">Jun - Jul 2026</p>
-                    <p class="project-desc">Retrieval-augmented assistant for factory maintenance technicians, built during a summer internship. An error code or fault description returns the corrective steps in Thai with citations to the manual pages. The demo runs on sample data.</p>
-                    <div class="project-tags">
-                        <span class="tag">Python</span>
-                        <span class="tag">FastAPI</span>
-                        <span class="tag">ChromaDB</span>
-                        <span class="tag">LLM</span>
-                        <span class="tag">RAG</span>
+                <article class="project-card work-card">
+                    <a href="https://solicwe.github.io/Maintenance-ai-chatbot/" class="work-shot" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                        <img src="pictures/work/maintenance.jpg" alt="Maintenance AI chat answering a machine fault with manual citations" width="960" height="600" loading="lazy">
+                    </a>
+                    <div class="work-body">
+                        <h3>Maintenance AI Chatbot</h3>
+                        <p class="project-role">Python &bull; FastAPI &bull; RAG &bull; ChromaDB</p>
+                        <p class="project-date">Jun &ndash; Jul 2026</p>
+                        <p class="project-desc">Assistant for factory maintenance technicians. An error code, a fault description or an HMI screenshot returns the repair steps in Thai, with the manual pages it used. CI on every push: 69 pytest files, ruff and mypy.</p>
+                        <p class="work-role"><strong>Solo, summer internship,</strong> with a mentor. The public demo runs on sample data.</p>
+                        <div class="work-links">
+                            <a href="https://solicwe.github.io/Maintenance-ai-chatbot/" class="project-link" target="_blank" rel="noopener">Live demo &rarr;</a>
+                            <a href="https://github.com/solicwe/Maintenance-ai-chatbot" class="project-link" target="_blank" rel="noopener">Source &rarr;</a>
+                        </div>
                     </div>
-                    <a href="https://solicwe.github.io/Maintenance-ai-chatbot/" class="project-link" target="_blank" rel="noopener">Live demo →</a>
-                    <a href="https://github.com/solicwe/Maintenance-ai-chatbot" class="project-link" target="_blank" rel="noopener">GitHub →</a>
                 </article>
-
-                <!-- SmartBrix -->
-                <article class="project-card">
-
-                    <h3>SmartBrix</h3>
-                    <p class="project-role">React • TypeScript • Team of 5</p>
-                    <p class="project-date">2026</p>
-                    <p class="project-desc">Smart-farm app that logs crop sweetness (Brix), forecasts the harvest grade and sells working growing recipes in a marketplace with shops, reviews and chat. Built for Thammasat Startup 2026 as the AI developer. Data is stored in the browser; device commands are simulated.</p>
-                    <div class="project-tags">
-                        <span class="tag">React</span>
-                        <span class="tag">TypeScript</span>
-                        <span class="tag">Vite</span>
-                        <span class="tag">Vitest</span>
-                        <span class="tag">Marketplace</span>
+                <article class="project-card work-card">
+                    <a href="https://solicwe.github.io/Warhammer-Warband/" class="work-shot" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                        <img src="pictures/work/warhammer.jpg" alt="Warhammer Warband army list, battle board and Damage Lab on a phone" width="960" height="600" loading="lazy">
+                    </a>
+                    <div class="work-body">
+                        <h3>Warhammer Warband</h3>
+                        <p class="project-role">TypeScript &bull; React &bull; Vite &bull; Vitest</p>
+                        <p class="project-date">Oct 2026 &ndash; now</p>
+                        <p class="project-desc">Battle simulator for a tabletop wargame, made for phones: army builder, a rules engine for 23 factions, a bot opponent, replays and a table-side scoring companion. Runs in the browser with no server; about 1,200 tests in CI.</p>
+                        <p class="work-role"><strong>Built mainly with AI coding agents.</strong> I set the architecture (a deterministic engine, rules stored as data, a separate UI layer) and checked each change against the tests.</p>
+                        <div class="work-links">
+                            <a href="https://solicwe.github.io/Warhammer-Warband/" class="project-link" target="_blank" rel="noopener">Live demo &rarr;</a>
+                            <a href="https://github.com/solicwe/Warhammer-Warband" class="project-link" target="_blank" rel="noopener">Source &rarr;</a>
+                        </div>
                     </div>
-                    <a href="https://solicwe.github.io/SmartBRIX/" class="project-link" target="_blank" rel="noopener">Live demo →</a>
-                    <a href="https://github.com/solicwe/SmartBRIX" class="project-link" target="_blank" rel="noopener">GitHub →</a>
                 </article>
-
-                <!-- BrainFit Project -->
-                <article class="project-card">
-                    
-                    <h3>BrainFit Application</h3>
-                    <p class="project-role">ReactJS • UI/UX Design</p>
-                    <p class="project-date">Aug 24 - Oct 8, 2025</p>
-                    <p class="project-desc">Assistive cognitive care application designed to support Alzheimer's patients through interactive activities and games, enhancing daily cognitive functions.</p>
-                    <div class="project-tags">
-                        <span class="tag">ReactJS</span>
-                        <span class="tag">JavaScript</span>
-                        <span class="tag">UI/UX</span>
-                        <span class="tag">Healthcare</span>
+                <article class="project-card work-card">
+                    <a href="https://solicwe.github.io/SmartBRIX/" class="work-shot" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                        <img src="pictures/work/smartbrix.jpg" alt="SmartBrix dashboard, recipe marketplace and farm assistant on a phone" width="960" height="600" loading="lazy">
+                    </a>
+                    <div class="work-body">
+                        <h3>SmartBrix</h3>
+                        <p class="project-role">React &bull; TypeScript &bull; Vite</p>
+                        <p class="project-date">May 2026</p>
+                        <p class="project-desc">Smart-farm app: log crop sweetness (Brix) to forecast the harvest grade, and buy or sell growing recipes in a marketplace with shops, reviews and chat. Data stays in the browser; device commands are simulated.</p>
+                        <p class="work-role"><strong>AI developer in a team of 5,</strong> Thammasat Startup 2026.</p>
+                        <div class="work-links">
+                            <a href="https://solicwe.github.io/SmartBRIX/" class="project-link" target="_blank" rel="noopener">Live demo &rarr;</a>
+                            <a href="https://github.com/solicwe/SmartBRIX" class="project-link" target="_blank" rel="noopener">Source &rarr;</a>
+                        </div>
                     </div>
-                    <a href="Projects/BrainFit.html" class="project-link">View Details →</a>
                 </article>
+            </div>
 
-                <!-- TedE Project -->
-                <article class="project-card">
-                    
-                    <h3>TedE Grade Calculator</h3>
-                    <p class="project-role">ReactJS • Web Development</p>
-                    <p class="project-date">Oct 14 - Dec 9, 2025</p>
-                    <p class="project-desc">Comprehensive GPA calculator and student ranking platform featuring modular UI components and responsive design for seamless user experience.</p>
-                    <div class="project-tags">
-                        <span class="tag">ReactJS</span>
-                        <span class="tag">JavaScript</span>
-                        <span class="tag">Web App</span>
+            <h3 class="earlier-title">Earlier projects</h3>
+            <ul class="earlier-list">
+                <li>
+                    <span class="project-date">2025</span>
+                    <span><strong>BrainFit</strong> &ndash; cognitive-training app for people with Alzheimer&rsquo;s, team of 5 (React).</span>
+                    <a href="Projects/BrainFit.html" class="project-link">Details &rarr;</a>
+                </li>
+                <li>
+                    <span class="project-date">2025</span>
+                    <span><strong>TedE</strong> &ndash; GPA calculator and class ranking for students (React).</span>
+                    <a href="Projects/TedE.html" class="project-link">Details &rarr;</a>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section section-tight">
+        <div class="section-container">
+            <h2 class="section-title">Experience</h2>
+            <div class="timeline">
+                <article class="timeline-item">
+                    <div class="timeline-dot" aria-hidden="true"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Jun &ndash; Jul 2026</span>
+                        <h3>Toyota Motor Thailand, Gateway Plant</h3>
+                        <p class="timeline-role">Summer Intern, Software and IT (Plant Administration)</p>
+                        <p>Built and presented a retrieval-augmented LLM prototype for maintenance technicians, from data pipeline to working demo, as a solo project with a mentor. It became the Maintenance AI Chatbot above, published with no company data.</p>
                     </div>
-                    <a href="Projects/TedE.html" class="project-link">View Details →</a>
                 </article>
-
             </div>
         </div>
     </section>
 
     <!-- Activities Section -->
-    <section id="activities" class="section">
+    <section id="activities" class="section section-tight">
         <div class="section-container">
             <h2 class="section-title">Activities & Leadership</h2>
             <div class="timeline">
@@ -166,12 +182,6 @@
                         <p class="timeline-role">Venue Team Committee</p>
                         <p>Coordinated event setup and stage preparation for the Faculty of Engineering freshmen orientation, facilitating inter-department communication.</p>
                         <a href="Activities/activity-freshman.html" class="timeline-link">View Gallery →</a>
-                        
-                        <div class="project-tags">
-                            <span class="tag">Management</span>
-                            <span class="tag">Communication</span>
-                            <span class="tag">Leadership</span>
-                        </div>
                     </div>
                 </article>
 
@@ -183,10 +193,6 @@
                         <p class="timeline-role">Exhibition Assistant</p>
                         <p>Represented SWU Metaverse booth at the MHESI National Fair, introducing educational innovations and guiding visitors through virtual experiences.</p>
                         <a href="Activities/activity-sci.html" class="timeline-link">View Gallery →</a>
-                        <div class="project-tags">
-                            <span class="tag">Presentation</span>
-                            <span class="tag">Communication</span>
-                        </div>
                     </div>
                 </article>
 
@@ -198,11 +204,6 @@
                         <p class="timeline-role">Head of Welfare Team</p>
                         <p>Led the welfare team for the Computer Engineering Department event, managing catering logistics and ensuring smooth coordination between all teams.</p>
                         <a href="Activities/activity-cpe.html" class="timeline-link">View Gallery →</a>
-                        <div class="project-tags">
-                            <span class="tag">Management</span>
-                            <span class="tag">Communication</span>
-                            <span class="tag">Leadership</span>
-                        </div>
                     </div>
                 </article>
 
@@ -214,10 +215,6 @@
                         <p class="timeline-role">Assistant Instructor & Developer</p>
                         <p>Guided nursing students in creating 3D classroom models using Blender, providing hands-on technical support and on-site setup assistance.</p>
                         <a href="Activities/activity-Nursing.html" class="timeline-link">View Gallery →</a>
-                        <div class="project-tags">
-                            <span class="tag">3D Modeling</span>
-                            <span class="tag">Communication</span>
-                        </div>
                     </div>
                 </article>
 
@@ -229,10 +226,6 @@
                         <p class="timeline-role">Booth Assistant</p>
                         <p>Assisted at SWU Metaverse booth during the 45th WUNCA conference, showcasing educational technologies and guiding international visitors.</p>
                         <a href="Activities/activity-wunca.html" class="timeline-link">View Gallery →</a>
-                        <div class="project-tags">
-                            <span class="tag">Presentation</span>
-                            <span class="tag">Communication</span>
-                        </div>
                     </div>
                 </article>
 
@@ -244,72 +237,71 @@
                         <p class="timeline-role">Metaverse Developer</p>
                         <p>Developed a comprehensive 3D cafeteria environment using Blender, integrating realistic textures and interactive elements for virtual exploration.</p>
                         <a href="Activities/activity-inam.html" class="timeline-link">View Gallery →</a>
-
-                        <div class="project-tags">
-                            <span class="tag">3D Modeling</span>
-                            <span class="tag">Communication</span>
-                        </div>
                     </div>
                 </article>
 
             </div>
         </div>
     </section>
-        </div>
-    </section>
 
     <!-- Skills Section -->
-    <section id="skills" class="section">
+    <section id="skills" class="section section-tight">
         <div class="section-container">
-            <h2 class="section-title">Technical Skills</h2>
+            <h2 class="section-title">Skills</h2>
             <div class="skills-grid">
-                
                 <div class="skill-category">
-                    <h3>Programming Languages</h3>
+                    <h3>Languages</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">Python</span>
+                        <span class="skill-tag">TypeScript</span>
                         <span class="skill-tag">JavaScript</span>
                         <span class="skill-tag">C</span>
-                        <span class="skill-tag">HTML5 / CSS3</span>
                     </div>
                 </div>
-
                 <div class="skill-category">
-                    <h3>Frameworks & Tools</h3>
+                    <h3>AI and ML</h3>
                     <div class="skill-tags">
-                        <span class="skill-tag">ReactJS</span>
-                        <span class="skill-tag">Unity</span>
-                        <span class="skill-tag">Git / GitHub</span>
-                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">RAG (ChromaDB, Qdrant)</span>
+                        <span class="skill-tag">LLM APIs and Ollama</span>
+                        <span class="skill-tag">XGBoost</span>
+                        <span class="skill-tag">SHAP</span>
+                        <span class="skill-tag">scikit-learn</span>
                     </div>
                 </div>
-
                 <div class="skill-category">
-                    <h3>Design & Media</h3>
+                    <h3>Web and backend</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">FastAPI</span>
+                        <span class="skill-tag">Flask</span>
+                        <span class="skill-tag">Streamlit</span>
+                        <span class="skill-tag">Node.js</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools and testing</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git and GitHub Actions</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">pytest</span>
+                        <span class="skill-tag">Vitest</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Design and media</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">Blender (3D)</span>
+                        <span class="skill-tag">Figma</span>
                         <span class="skill-tag">Adobe Photoshop</span>
                         <span class="skill-tag">Adobe Premiere Pro</span>
-                        <span class="skill-tag">Canva</span>
-                        <span class="skill-tag">Figma</span>
                     </div>
                 </div>
-                <div class="skill-category">
-                    <h3>Soft Skills</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Communication</span>
-                        <span class="skill-tag">Teamwork</span>
-                        <span class="skill-tag">Leadership</span>
-                        <span class="skill-tag">Problem Solving</span>
-                    </div>
-                </div>
-
             </div>
         </div>
     </section>
 
     <!-- Education Section -->
-    <section id="education" class="section">
+    <section id="education" class="section section-tight">
         <div class="section-container">
             <h2 class="section-title">Education</h2>
             <article class="education-card">
@@ -340,10 +332,10 @@
     <!-- Contact Section -->
     <section id="contact" class="section">
         <div class="section-container">
-            <h2 class="section-title">Get In Touch</h2>
+            <h2 class="section-title">Contact</h2>
             <div class="contact-content">
                 <div class="contact-info">
-                    <h3>Contact</h3>
+                    <p class="contact-note">Email is the best way to reach me.</p>
                     
                     <div class="contact-methods">
                         
@@ -355,13 +347,7 @@
                             </div>
                         </div>
 
-                        <div class="contact-method">
-                            
-                            <div>
-                                <p class="contact-label">Phone</p>
-                                <a href="tel:+66940175289">094-017-5289</a>
-                            </div>
-                        </div>
+                        
 
                         <div class="contact-method">
                           
@@ -379,7 +365,7 @@
 
     <!-- Footer -->
     <footer class="footer">
-        <p>&copy; 2026 Sorawit Padungkul. All rights reserved.</p>
+        <p>&copy; 2026 Sorawit Padungkul &middot; <a href="https://github.com/solicwe/PORTFOLIO">Source of this site</a></p>
     </footer>
 
     <!-- Scripts -->
