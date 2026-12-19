@@ -150,7 +150,7 @@ strong { color: var(--ink); font-weight: 600; }
     .facts dt { padding-top: 10px; }
     .row, .skills { grid-template-columns: 1fr; gap: 4px; }
     .skills dd { margin-bottom: 10px; }
-    .photo-strip { grid-template-columns: repeat(2, 1fr); }
+    .photo-strip { gap: 6px; }
     .gallery { grid-template-columns: 1fr; }
     .page h1 { font-size: 1.6rem; }
 }
