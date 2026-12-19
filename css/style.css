@@ -239,3 +239,18 @@ strong { color: var(--ink); font-weight: 600; }
     body { background: white; }
     .card { border-color: #ccc; break-inside: avoid; }
 }
+
+/* --- Screens on detail pages: wide shots two per row, phone shots four per row --- */
+.shots { display: grid; gap: 16px; margin-top: 12px; }
+.shots.wide { grid-template-columns: repeat(2, 1fr); }
+.shots.phone { grid-template-columns: repeat(4, 1fr); }
+.shots figure { margin: 0; }
+.shots a { display: block; overflow: hidden; border-radius: 8px; border: 1px solid var(--line); background: var(--white); }
+.shots img { width: 100%; transition: transform 0.4s var(--ease); }
+.shots figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 6px; line-height: 1.4; }
+.shots a:active img { transform: scale(0.98); transition-duration: 0.08s; }
+@media (hover: hover) { .shots a:hover img { transform: scale(1.03); } }
+@media (max-width: 720px) {
+    .shots.wide { grid-template-columns: 1fr; }
+    .shots.phone { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+}
