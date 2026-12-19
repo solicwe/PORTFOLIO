@@ -3,114 +3,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="TedE Grade Calculator - GPA Calculator and Student Ranking Platform">
-    <title>TedE Grade Calculator | Sorawit Padungkul</title>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <title>TedE grade calculator &middot; Sorawit Padungkul</title>
+    <meta name="description" content="Web app that calculates GPA, shows progress by term and ranks students anonymously.">
+    <meta name="author" content="Sorawit Padungkul">
+    <link rel="icon" type="image/jpeg" href="../pictures/Myself.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-    <canvas id="gridCanvas" aria-hidden="true"></canvas>
-    
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="../index.html" class="nav-logo">SP</a>
-            <ul class="nav-menu">
-                <li><a href="../index.html" class="nav-link">Home</a></li>
-                <li><a href="../index.html#projects" class="nav-link active">Projects</a></li>
+    <header class="site-header">
+        <div class="wrap">
+            <a href="../index.html" class="site-name">Sorawit Padungkul</a>
+            <nav aria-label="Main"><ul class="site-nav"><li><a href="../index.html#work">Work</a></li><li><a href="../index.html#experience">Experience</a></li><li><a href="../index.html#activities">Activities</a></li><li><a href="../index.html#contact">Contact</a></li></ul></nav>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <article class="page">
+            <a href="../index.html#earlier" class="back">&larr; All projects</a>
+            <h1>TedE grade calculator</h1>
+            <p class="lead">Web app that calculates GPA, shows progress by term and ranks students anonymously.</p>
+            <dl class="meta">
+                <div><dt>Date</dt><dd>Oct 14 &ndash; Dec 9, 2025</dd></div>
+                <div><dt>Team</dt><dd>Course project team</dd></div>
+                <div><dt>Role</dt><dd>Front-end developer, UI design</dd></div>
+                <div><dt>Stack</dt><dd>React, JavaScript, HTML, CSS, Firebase</dd></div>
+            </dl>
+            <h2>What it does</h2>
+            <ul>
+                <li>Calculates GPA from the grades a student enters, right away</li>
+                <li>Shows whether grades go up or down from term to term in a simple chart</li>
+                <li>An anonymous leaderboard ranks students in the class</li>
+                <li>Works on phones and computers</li>
             </ul>
+            <h2>My part</h2>
+            <ul>
+                <li>Designed and built the front end in React</li>
+                <li>Wrote the weighted-grade and ranking calculations</li>
+                <li>Connected the front end to the Firebase backend so grades and rankings show correctly</li>
+            </ul>
+            <p class="links"><a href="https://tede-c7e37.web.app" target="_blank" rel="noopener">Live site</a> <a href="https://github.com/BEMO-Panu/CPE204" target="_blank" rel="noopener">Source</a></p>
+        </article>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <span>&copy; 2026 Sorawit Padungkul</span>
+            <span><a href="mailto:prem25.sorawit@gmail.com">prem25.sorawit@gmail.com</a> &middot; <a href="https://github.com/solicwe">github.com/solicwe</a></span>
         </div>
-    </nav>
-
-    <section class="section">
-        <div class="section-container">
-            <a href="../index.html#projects" class="btn btn-secondary" style="margin-bottom: 30px;">← Back to Projects</a>
-            
-            <article class="project-card" style="max-width: 900px; margin: 0 auto;">
-
-                
-                <h1 class="section-title" style="margin-bottom: 20px;">TedE Grade Calculator</h1>
-                
-                <div style="text-align: left; line-height: 1.8;">
-                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-bottom: 30px; padding: 25px; background: var(--gray-100); border-radius: 12px;">
-                        <div>
-                            <p style="color: var(--secondary); font-size: 0.9rem; text-transform: uppercase; font-weight: 600; margin-bottom: 5px;">Timeline</p>
-                            <p style="font-family: var(--font-code); font-weight: 600;">14 Oct - 9 Dec, 2025</p>
-                        </div>
-                        <div>
-                            <p style="color: var(--secondary); font-size: 0.9rem; text-transform: uppercase; font-weight: 600; margin-bottom: 5px;">Role</p>
-                            <p style="font-weight: 600;">Front-End Developer, UI/UX Designer</p>
-                        </div>
-                        <div>
-                            <p style="color: var(--secondary); font-size: 0.9rem; text-transform: uppercase; font-weight: 600; margin-bottom: 5px;">Tech Stack</p>
-                            <p style="font-weight: 600;">ReactJS, HTML5, CSS, JavaScript , Firebase</p>
-                        </div>
-                    </div>
-
-                    <div class="project-tags" style="justify-content: center; margin-bottom: 30px;">
-                        <span class="tag">ReactJS</span>
-                        <span class="tag">JavaScript</span>
-                        <span class="tag">HTML5</span>
-                        <span class="tag">CSS3</span>
-                        <span class="tag">Firebase</span>
-                        <span class="tag">Web Application</span>
-                        <span class="tag">Education</span>
-                    </div>
-
-                    <hr style="margin: 30px 0; border: 0; border-top: 2px solid var(--gray-200);">
-                    
-                    <h3 style="color: var(--primary); margin-bottom: 15px; font-size: 1.5rem;">Project Overview</h3>
-                    <p style="color: var(--secondary); margin-bottom: 25px;">
-        TedE is a grade tracking app I’ve been working on since 2022. 
-        It helps students calculate their GPA easily and see how they improve over time. 
-        I also added a fun "Leaderboard" feature so students can see their rankings and compete with friends anonymously.
-    </p>
-
-                    <h3 style="color: var(--primary); margin-bottom: 15px; font-size: 1.5rem;">Key Features</h3>
-                    <ul style="margin-left: 20px; color: var(--secondary); margin-bottom: 25px; line-height: 2;">
-        <li><strong>Easy GPA Calculator:</strong> Just type in your grades, and it calculates the result instantly.</li>
-        <li><strong>Ranking System:</strong> A live leaderboard to see who’s top of the class (compete anonymously).</li>
-        <li><strong>Progress Charts:</strong> Simple graphs that show if your grades are going up or down each term.</li>
-        <li><strong>Works Everywhere:</strong> Designed to look great on both phones and computers.</li>
-    </ul>
-
-                    <h3 style="color: var(--primary); margin-bottom: 15px; font-size: 1.5rem;">Technical Implementation</h3>
-                    <ul style="margin-left: 20px; color: var(--secondary); margin-bottom: 25px; line-height: 2;">
-        <li><strong>Logic Implementation:</strong> Wrote the algorithms for weighted grade calculations and ranking logic.</li>
-        <li><strong>UI/UX Design:</strong> Created a clean, student-focused interface that simplifies complex data entry.</li>
-        <li><strong>Feature Iteration:</strong> Continuously added features based on real user feedback (e.g., the ranking system).</li>
-    </ul>
-
-                    <h3 style="color: var(--primary); margin-bottom: 15px; font-size: 1.5rem;">My Contributions</h3>
-                    <ul style="margin-left: 20px; color: var(--secondary); margin-bottom: 25px; line-height: 2;">
-        <li><strong>Frontend Developer:</strong> I was in charge of the website's design and code using React.js.</li>
-    <li><strong>User Interface:</strong> I built the screens and menus to be super simple for students to use on both phone and computer.</li>
-    <li><strong>Team Integration:</strong> I connected my frontend code with the backend system to ensure the grades and rankings display correctly.</li>
-    </ul>
-
-                    <h3 style="color: var(--primary); margin-bottom: 15px; font-size: 1.5rem;">Learning Outcomes</h3>
-                    <ul style="margin-left: 20px; color: var(--secondary); margin-bottom: 25px; line-height: 2;">
-        <li><strong>Building Websites:</strong> Learned how to turn a design idea into a real, working website.</li>
-    <li><strong>Connecting Data:</strong> Learned how to link my frontend screens to the database so real information shows up.</li>
-    <li><strong>Team Collaboration:</strong> Learned how to work closely with backend developers to make the whole system come together.</li>
-    </ul>
-                    <div style="margin-top: 40px; text-align: center;">
-                        <a href="https://github.com/BEMO-Panu/CPE204" target="_blank" class="btn btn-secondary" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 12px 24px; text-decoration: none; font-weight: 600;">
-                            <svg height="22" viewBox="0 0 16 16" version="1.1" width="22" aria-hidden="true" style="fill: currentColor;">
-                                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"></path>
-                            </svg>
-                            View Source Code
-                        </a>
-                    </div>
-                    
-                </div>
-            </article>
-        </div>
-    </section>
-
-    <footer class="footer">
-        <p>&copy; 2026 Sorawit Padungkul. All rights reserved.</p>
     </footer>
-    
-    <script src="../js/script.js"></script>
 </body>
 </html>
