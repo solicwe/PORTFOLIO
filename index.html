@@ -3,372 +3,241 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Sorawit Padungkul, Computer Engineering student at Srinakharinwirot University. Projects in AI, healthcare and web apps, each with a live demo.">
-    <meta name="author" content="Sorawit Padungkul">
-    <meta name="keywords" content="Computer Engineering, Portfolio, Web Development, React, Python">
     <title>Sorawit Padungkul &middot; Computer Engineering</title>
-    <link rel="icon" type="image/png" href="pictures/Myself.jpg">
-    <!-- Fonts -->
+    <meta name="description" content="Sorawit Padungkul, Computer Engineering student at Srinakharinwirot University. AI and web projects, each with a live demo and source code.">
+    <meta name="author" content="Sorawit Padungkul">
+    <link rel="icon" type="image/jpeg" href="pictures/Myself.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Stylesheet -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!-- Animated Background Canvas -->
-    <canvas id="gridCanvas" aria-hidden="true"></canvas>
-    
-    <!-- Navigation -->
-    <nav class="navbar" role="navigation">
-        <div class="nav-container">
-            <a href="#home" class="nav-logo" aria-label="Home">Sorawit P.</a>
-            <ul class="nav-menu">
-                <li><a href="#home" class="nav-link active">Home</a></li>
-                <li><a href="#projects" class="nav-link">Work</a></li>
-                <li><a href="#experience" class="nav-link">Experience</a></li>
-                <li><a href="#activities" class="nav-link">Activities</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#education" class="nav-link">Education</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-            <button class="menu-toggle" aria-label="Toggle navigation menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+    <header class="site-header">
+        <div class="wrap">
+            <a href="index.html" class="site-name">Sorawit Padungkul</a>
+            <nav aria-label="Main"><ul class="site-nav"><li><a href="#work">Work</a></li><li><a href="#experience">Experience</a></li><li><a href="#activities">Activities</a></li><li><a href="#contact">Contact</a></li></ul></nav>
         </div>
-    </nav>
+    </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="section hero-section">
-        <div class="hero-content">
-            <div class="profile-image-container">
-                <img src="pictures/Myself.jpg" alt="Sorawit Padungkul - Computer Engineering Student" class="profile-image">
-                <div class="profile-ring" aria-hidden="true"></div>
-            </div>
-            <h1 class="hero-title">
-                <span class="title-line">Sorawit</span>
-                <span class="title-line">Padungkul</span>
-            </h1>
-            <p class="hero-subtitle">Computer Engineering Student</p>
-            <p class="hero-location">Srinakharinwirot University, class of 2027</p>
-            <p class="hero-intro">I build software people can open and try: an ICU early-warning model, a maintenance assistant from my internship, and a strategy game for phones.</p>
-            <p class="hero-links">
-                <a href="#projects">See the work</a>
-                <a href="https://github.com/solicwe" target="_blank" rel="noopener">GitHub</a>
-                <a href="mailto:prem25.sorawit@gmail.com">Email</a>
-            </p>
-        </div>
-    </section>
-
-    <!-- Selected Work -->
-    <section id="projects" class="section">
-        <div class="section-container">
-            <h2 class="section-title">Selected Work</h2>
-            <div class="projects-grid work-grid">
-                <article class="project-card work-card">
-                    <a href="https://sepsislens-zfvypsxu5ndedth8zoxhdh.streamlit.app" class="work-shot" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                        <img src="pictures/work/sepsislens.jpg" alt="SepsisLens ward view with sepsis risk per patient" width="960" height="600" loading="lazy">
-                    </a>
-                    <div class="work-body">
-                        <h3>SepsisLens</h3>
-                        <p class="project-role">Python &bull; XGBoost &bull; SHAP &bull; Streamlit</p>
-                        <p class="project-date">Sep &ndash; Nov 2026</p>
-                        <p class="project-desc">ICU sepsis early-warning prototype. It replays ICU records hour by hour through an XGBoost model, explains each alert with SHAP and shows SIRS and qSOFA beside it. Hourly AUROC 0.80 on 8,068 held-out patients; the README reports where it does not transfer to other hospitals.</p>
-                        <p class="work-role"><strong>Team of 2.</strong> Research prototype, not for clinical use.</p>
-                        <div class="work-links">
-                            <a href="https://sepsislens-zfvypsxu5ndedth8zoxhdh.streamlit.app" class="project-link" target="_blank" rel="noopener">Live demo &rarr;</a>
-                            <a href="https://github.com/solicwe/SepsisLens" class="project-link" target="_blank" rel="noopener">Source &rarr;</a>
-                        </div>
-                    </div>
-                </article>
-                <article class="project-card work-card">
-                    <a href="https://solicwe.github.io/Maintenance-ai-chatbot/" class="work-shot" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                        <img src="pictures/work/maintenance.jpg" alt="Maintenance AI chat answering a machine fault with manual citations" width="960" height="600" loading="lazy">
-                    </a>
-                    <div class="work-body">
-                        <h3>Maintenance AI Chatbot</h3>
-                        <p class="project-role">Python &bull; FastAPI &bull; RAG &bull; ChromaDB</p>
-                        <p class="project-date">Jun &ndash; Jul 2026</p>
-                        <p class="project-desc">Assistant for factory maintenance technicians. An error code, a fault description or an HMI screenshot returns the repair steps in Thai, with the manual pages it used. CI on every push: 69 pytest files, ruff and mypy.</p>
-                        <p class="work-role"><strong>Solo, summer internship,</strong> with a mentor. The public demo runs on sample data.</p>
-                        <div class="work-links">
-                            <a href="https://solicwe.github.io/Maintenance-ai-chatbot/" class="project-link" target="_blank" rel="noopener">Live demo &rarr;</a>
-                            <a href="https://github.com/solicwe/Maintenance-ai-chatbot" class="project-link" target="_blank" rel="noopener">Source &rarr;</a>
-                        </div>
-                    </div>
-                </article>
-                <article class="project-card work-card">
-                    <a href="https://solicwe.github.io/Warhammer-Warband/" class="work-shot" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                        <img src="pictures/work/warhammer.jpg" alt="Warhammer Warband army list, battle board and Damage Lab on a phone" width="960" height="600" loading="lazy">
-                    </a>
-                    <div class="work-body">
-                        <h3>Warhammer Warband</h3>
-                        <p class="project-role">TypeScript &bull; React &bull; Vite &bull; Vitest</p>
-                        <p class="project-date">Oct 2026 &ndash; now</p>
-                        <p class="project-desc">Battle simulator for a tabletop wargame, made for phones: army builder, a rules engine for 23 factions, a bot opponent, replays and a table-side scoring companion. Runs in the browser with no server; about 1,200 tests in CI.</p>
-                        <p class="work-role"><strong>Built mainly with AI coding agents.</strong> I set the architecture (a deterministic engine, rules stored as data, a separate UI layer) and checked each change against the tests.</p>
-                        <div class="work-links">
-                            <a href="https://solicwe.github.io/Warhammer-Warband/" class="project-link" target="_blank" rel="noopener">Live demo &rarr;</a>
-                            <a href="https://github.com/solicwe/Warhammer-Warband" class="project-link" target="_blank" rel="noopener">Source &rarr;</a>
-                        </div>
-                    </div>
-                </article>
-                <article class="project-card work-card">
-                    <a href="https://solicwe.github.io/SmartBRIX/" class="work-shot" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                        <img src="pictures/work/smartbrix.jpg" alt="SmartBrix dashboard, recipe marketplace and farm assistant on a phone" width="960" height="600" loading="lazy">
-                    </a>
-                    <div class="work-body">
-                        <h3>SmartBrix</h3>
-                        <p class="project-role">React &bull; TypeScript &bull; Vite</p>
-                        <p class="project-date">May 2026</p>
-                        <p class="project-desc">Smart-farm app: log crop sweetness (Brix) to forecast the harvest grade, and buy or sell growing recipes in a marketplace with shops, reviews and chat. Data stays in the browser; device commands are simulated.</p>
-                        <p class="work-role"><strong>AI developer in a team of 5,</strong> Thammasat Startup 2026.</p>
-                        <div class="work-links">
-                            <a href="https://solicwe.github.io/SmartBRIX/" class="project-link" target="_blank" rel="noopener">Live demo &rarr;</a>
-                            <a href="https://github.com/solicwe/SmartBRIX" class="project-link" target="_blank" rel="noopener">Source &rarr;</a>
-                        </div>
-                    </div>
-                </article>
-            </div>
-
-            <h3 class="earlier-title">Earlier projects</h3>
-            <ul class="earlier-list">
-                <li>
-                    <span class="project-date">2025</span>
-                    <span><strong>BrainFit</strong> &ndash; cognitive-training app for people with Alzheimer&rsquo;s, team of 5 (React).</span>
-                    <a href="Projects/BrainFit.html" class="project-link">Details &rarr;</a>
-                </li>
-                <li>
-                    <span class="project-date">2025</span>
-                    <span><strong>TedE</strong> &ndash; GPA calculator and class ranking for students (React).</span>
-                    <a href="Projects/TedE.html" class="project-link">Details &rarr;</a>
-                </li>
-            </ul>
-        </div>
-    </section>
-
-    <!-- Experience -->
-    <section id="experience" class="section section-tight">
-        <div class="section-container">
-            <h2 class="section-title">Experience</h2>
-            <div class="timeline">
-                <article class="timeline-item">
-                    <div class="timeline-dot" aria-hidden="true"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">Jun &ndash; Jul 2026</span>
-                        <h3>Toyota Motor Thailand, Gateway Plant</h3>
-                        <p class="timeline-role">Summer Intern, Software and IT (Plant Administration)</p>
-                        <p>Built and presented a retrieval-augmented LLM prototype for maintenance technicians, from data pipeline to working demo, as a solo project with a mentor. It became the Maintenance AI Chatbot above, published with no company data.</p>
-                    </div>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- Activities Section -->
-    <section id="activities" class="section section-tight">
-        <div class="section-container">
-            <h2 class="section-title">Activities & Leadership</h2>
-            <div class="timeline">
-                
-                <article class="timeline-item">
-                    <div class="timeline-dot" aria-hidden="true"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">Jul 24-25, 2025</span>
-                        <h3>Faculty Freshmen Orientation</h3>
-                        <p class="timeline-role">Venue Team Committee</p>
-                        <p>Coordinated event setup and stage preparation for the Faculty of Engineering freshmen orientation, facilitating inter-department communication.</p>
-                        <a href="Activities/activity-freshman.html" class="timeline-link">View Gallery →</a>
-                    </div>
-                </article>
-
-                <article class="timeline-item">
-                    <div class="timeline-dot" aria-hidden="true"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">Aug 11-14, 2025</span>
-                        <h3>SCI POWER FOR FUTURE THAILAND</h3>
-                        <p class="timeline-role">Exhibition Assistant</p>
-                        <p>Represented SWU Metaverse booth at the MHESI National Fair, introducing educational innovations and guiding visitors through virtual experiences.</p>
-                        <a href="Activities/activity-sci.html" class="timeline-link">View Gallery →</a>
-                    </div>
-                </article>
-
-                <article class="timeline-item">
-                    <div class="timeline-dot" aria-hidden="true"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">Aug 13 & 14, 2025</span>
-                        <h3>CPE Family Connection</h3>
-                        <p class="timeline-role">Head of Welfare Team</p>
-                        <p>Led the welfare team for the Computer Engineering Department event, managing catering logistics and ensuring smooth coordination between all teams.</p>
-                        <a href="Activities/activity-cpe.html" class="timeline-link">View Gallery →</a>
-                    </div>
-                </article>
-
-                <article class="timeline-item">
-                    <div class="timeline-dot" aria-hidden="true"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">Aug 16-17, 2025</span>
-                        <h3>Metaverse Workshop for Nursing College</h3>
-                        <p class="timeline-role">Assistant Instructor & Developer</p>
-                        <p>Guided nursing students in creating 3D classroom models using Blender, providing hands-on technical support and on-site setup assistance.</p>
-                        <a href="Activities/activity-Nursing.html" class="timeline-link">View Gallery →</a>
-                    </div>
-                </article>
-
-                <article class="timeline-item">
-                    <div class="timeline-dot" aria-hidden="true"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">Sep 3-4, 2025</span>
-                        <h3>WUNCA 45th Conference</h3>
-                        <p class="timeline-role">Booth Assistant</p>
-                        <p>Assisted at SWU Metaverse booth during the 45th WUNCA conference, showcasing educational technologies and guiding international visitors.</p>
-                        <a href="Activities/activity-wunca.html" class="timeline-link">View Gallery →</a>
-                    </div>
-                </article>
-
-                <article class="timeline-item">
-                    <div class="timeline-dot" aria-hidden="true"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">Dec 5-6, 2025</span>
-                        <h3>Metaverse Workshop: Inam Cafe & Bar</h3>
-                        <p class="timeline-role">Metaverse Developer</p>
-                        <p>Developed a comprehensive 3D cafeteria environment using Blender, integrating realistic textures and interactive elements for virtual exploration.</p>
-                        <a href="Activities/activity-inam.html" class="timeline-link">View Gallery →</a>
-                    </div>
-                </article>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="section section-tight">
-        <div class="section-container">
-            <h2 class="section-title">Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3>Languages</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">TypeScript</span>
-                        <span class="skill-tag">JavaScript</span>
-                        <span class="skill-tag">C</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>AI and ML</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">RAG (ChromaDB, Qdrant)</span>
-                        <span class="skill-tag">LLM APIs and Ollama</span>
-                        <span class="skill-tag">XGBoost</span>
-                        <span class="skill-tag">SHAP</span>
-                        <span class="skill-tag">scikit-learn</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Web and backend</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">React</span>
-                        <span class="skill-tag">FastAPI</span>
-                        <span class="skill-tag">Flask</span>
-                        <span class="skill-tag">Streamlit</span>
-                        <span class="skill-tag">Node.js</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Tools and testing</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Git and GitHub Actions</span>
-                        <span class="skill-tag">Docker</span>
-                        <span class="skill-tag">pytest</span>
-                        <span class="skill-tag">Vitest</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Design and media</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Blender (3D)</span>
-                        <span class="skill-tag">Figma</span>
-                        <span class="skill-tag">Adobe Photoshop</span>
-                        <span class="skill-tag">Adobe Premiere Pro</span>
-                    </div>
+    <main class="wrap">
+        <section class="intro" aria-label="About">
+            <div class="intro-head">
+                <img src="pictures/Myself.jpg" alt="Sorawit Padungkul" class="intro-photo" width="104" height="104">
+                <div>
+                    <h1>Sorawit Padungkul</h1>
+                    <p class="intro-role">Computer Engineering &middot; Srinakharinwirot University &middot; Class of 2027</p>
                 </div>
             </div>
-        </div>
-    </section>
+            <p class="intro-bio">I build AI and web software that people can open and use: an early-warning monitor for sepsis in intensive care, a maintenance assistant for factory technicians, and a battle simulator for phones.</p>
+            <p class="intro-bio">Last summer I interned at Toyota Motor Thailand, where I built and presented a retrieval-augmented LLM prototype. Every project below has a live demo and its source code.</p>
+            <p class="intro-links"><a href="https://github.com/solicwe" target="_blank" rel="noopener">GitHub</a> <a href="mailto:prem25.sorawit@gmail.com">Email</a></p>
+        </section>
 
-    <!-- Education Section -->
-    <section id="education" class="section section-tight">
-        <div class="section-container">
-            <h2 class="section-title">Education</h2>
-            <article class="education-card">
-                <div class="education-header">
-
-                    <div>
-                        <h3>Bachelor of Engineering</h3>
-                        <p class="education-major">Computer Engineering</p>
-                    </div>
-                </div>
-                <div class="education-details">
-                    <p class="education-institution">Srinakharinwirot University</p>
-                    <p class="education-location">Bangkok, Thailand</p>
-                    <p class="education-period">4-Year Program • Class of 2027</p>
-                </div>
-                <div class="education-highlights">
-                    <h4>Academic Highlights</h4>
-                    <ul>
-                        <li><strong>Cumulative GPA:</strong> 3.27</li>
-                        <li><strong>Latest Semester GPA:</strong> 3.84</li>
-                        <li><strong>English Proficiency:</strong> SWUSET Level B2</li>
-                    </ul>
+        <section class="section" id="work">
+            <h2 class="section-label">Work</h2>
+            <article class="work" id="sepsislens">
+                <a class="work-shot" href="https://sepsislens-zfvypsxu5ndedth8zoxhdh.streamlit.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                    <img src="pictures/work/sepsislens.jpg" alt="SepsisLens ward screen: sepsis risk per bed, vital signs and the alert explanation" width="960" height="600" loading="lazy">
+                </a>
+                <div>
+                    <div class="work-title"><h3>SepsisLens</h3><span class="date">Sep &ndash; Nov 2026</span></div>
+                    <p class="work-lead">Early-warning monitor prototype for sepsis in intensive care.</p>
+                    <dl class="facts">
+                    <dt>What it does</dt><dd>Replays de-identified ICU records hour by hour and shows each bed&rsquo;s sepsis risk, with the SIRS, qSOFA and partial SOFA rule scores beside the model and a Thai handover summary for the next shift.</dd>
+                    <dt>How it works</dt><dd>An XGBoost model scores 40 hourly features and TreeSHAP explains every alert. Streamlit interface, SQLite audit log, and a model loads only if its files match the SHA-256 checksums in its manifest. 323 tests in CI.</dd>
+                    <dt>Result</dt><dd>Hourly AUROC 0.80 on a held-out test split of 8,068 patients. Lower on two other ICU datasets (0.61 and 0.52); the model card reports both. Research prototype, not for clinical use.</dd>
+                    <dt>Team</dt><dd>Team of two; we shared the research, data work and code.</dd>
+                    </dl>
+                    <p class="stack">Python &middot; XGBoost &middot; SHAP &middot; Streamlit &middot; SQLite</p>
+                    <p class="links"><a href="https://sepsislens-zfvypsxu5ndedth8zoxhdh.streamlit.app" target="_blank" rel="noopener">Live demo</a> <a href="https://github.com/solicwe/SepsisLens" target="_blank" rel="noopener">Source</a> <a href="https://github.com/solicwe/SepsisLens/blob/main/docs/MODEL_CARD.md" target="_blank" rel="noopener">Model card</a></p>
                 </div>
             </article>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section">
-        <div class="section-container">
-            <h2 class="section-title">Contact</h2>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <p class="contact-note">Email is the best way to reach me.</p>
-                    
-                    <div class="contact-methods">
-                        
-                        <div class="contact-method">
-                           
-                            <div>
-                                <p class="contact-label">Email</p>
-                                <a href="mailto:prem25.sorawit@gmail.com">prem25.sorawit@gmail.com</a>
-                            </div>
-                        </div>
-
-                        
-
-                        <div class="contact-method">
-                          
-                            <div>
-                                <p class="contact-label">GitHub</p>
-                                <a href="https://github.com/solicwe" target="_blank" rel="noopener noreferrer">github.com/solicwe</a>
-                            </div>
-                        </div>
-
-                    </div>
+            <article class="work" id="maintenance">
+                <a class="work-shot" href="https://solicwe.github.io/Maintenance-ai-chatbot/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                    <img src="pictures/work/maintenance.jpg" alt="Maintenance AI chat: an error code answered with repair steps and manual citations" width="960" height="600" loading="lazy">
+                </a>
+                <div>
+                    <div class="work-title"><h3>Maintenance AI Chatbot</h3><span class="date">Jun &ndash; Jul 2026</span></div>
+                    <p class="work-lead">Maintenance assistant for factory technicians, built during my internship at Toyota Motor Thailand.</p>
+                    <dl class="facts">
+                    <dt>What it does</dt><dd>A technician types an error code, describes a fault or sends a screenshot of the machine panel, and gets the repair steps in Thai with the manual pages they came from. A QR code on each machine opens a chat for that machine.</dd>
+                    <dt>How it works</dt><dd>FastAPI backend. Each question searches the manuals (embeddings in ChromaDB), an error-code table taken from the manuals, and machine data such as parts, stock and repair history in parallel; one streamed answer is composed from the results. Works with any OpenAI-compatible model, hosted or self-hosted.</dd>
+                    <dt>Result</dt><dd>Presented to the department as a working prototype. CI runs 69 test files, ruff and mypy on every push. The public demo runs on sample data; the repository holds no company data.</dd>
+                    </dl>
+                    <p class="stack">Python &middot; FastAPI &middot; ChromaDB &middot; LLM &middot; RAG</p>
+                    <p class="links"><a href="https://solicwe.github.io/Maintenance-ai-chatbot/" target="_blank" rel="noopener">Live demo</a> <a href="https://github.com/solicwe/Maintenance-ai-chatbot" target="_blank" rel="noopener">Source</a> <a href="https://github.com/solicwe/Maintenance-ai-chatbot/blob/main/ARCHITECTURE.md" target="_blank" rel="noopener">Architecture</a></p>
                 </div>
-            </div>
+            </article>
+            <article class="work" id="warhammer">
+                <a class="work-shot" href="https://solicwe.github.io/Warhammer-Warband/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                    <img src="pictures/work/warhammer.jpg" alt="Warhammer Warband on a phone: army list, battle board and Damage Lab" width="960" height="600" loading="lazy">
+                </a>
+                <div>
+                    <div class="work-title"><h3>Warhammer Warband</h3><span class="date">Oct 2026 &ndash; now</span></div>
+                    <p class="work-lead">Battle simulator for the Warhammer 40,000 tabletop game, made for phones.</p>
+                    <dl class="facts">
+                    <dt>What it does</dt><dd>Build an army from 23 factions, play a full battle against a bot from Easy to Expert, replay it move by move, or keep score beside a real table. A Damage Lab runs an attack 100 times and shows the expected damage.</dd>
+                    <dt>How it works</dt><dd>Layers that depend one way only: screens, bot, faction rules, rules engine, game engine; a test checks it. Rules are stored as data, so most new rules need no new code. Dice are seeded, so every battle replays exactly; the bot runs in a Web Worker. No server.</dd>
+                    <dt>Result</dt><dd>About 72,000 lines of TypeScript, 1,203 tests in CI, deployed to GitHub Pages on every push.</dd>
+                    </dl>
+                    <p class="stack">TypeScript &middot; React 19 &middot; Vite &middot; Vitest</p>
+                    <p class="links"><a href="https://solicwe.github.io/Warhammer-Warband/" target="_blank" rel="noopener">Live demo</a> <a href="https://github.com/solicwe/Warhammer-Warband" target="_blank" rel="noopener">Source</a></p>
+                </div>
+            </article>
+            <article class="work" id="smartbrix">
+                <a class="work-shot" href="https://solicwe.github.io/SmartBRIX/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                    <img src="pictures/work/smartbrix.jpg" alt="SmartBrix on a phone: farm dashboard, recipe marketplace and farm assistant" width="960" height="600" loading="lazy">
+                </a>
+                <div>
+                    <div class="work-title"><h3>SmartBrix</h3><span class="date">May 2026</span></div>
+                    <p class="work-lead">Smart-farm app and growing-recipe marketplace for Thammasat Startup 2026.</p>
+                    <dl class="facts">
+                    <dt>What it does</dt><dd>Log fruit sweetness (Brix) to get a harvest-grade forecast and days to target, choose a growing recipe per pot, and give typed or spoken Thai commands to a farm assistant. A marketplace sells recipes, with shops, reviews, a cart and chat with the seller.</dd>
+                    <dt>How it works</dt><dd>React and TypeScript on Vite with no server: data stays in the browser. Passwords are hashed with PBKDF2 and sign-in locks after 5 failed tries. Device commands are simulated until an ESP32 is connected. 60 Vitest tests; GitHub Actions builds and deploys every push.</dd>
+                    <dt>Team</dt><dd>Team of 5; my role was AI developer.</dd>
+                    </dl>
+                    <p class="stack">React &middot; TypeScript &middot; Vite &middot; Vitest</p>
+                    <p class="links"><a href="https://solicwe.github.io/SmartBRIX/" target="_blank" rel="noopener">Live demo</a> <a href="https://github.com/solicwe/SmartBRIX" target="_blank" rel="noopener">Source</a></p>
+                </div>
+            </article>
+        </section>
+
+        <section class="section" id="earlier">
+            <h2 class="section-label">Earlier projects</h2>
+            <ul class="rows">
+                <li class="row">
+                    <span class="date">Oct &ndash; Dec 2025</span>
+                    <div>
+                        <h3>TedE grade calculator</h3>
+                        <p>GPA calculator with progress charts and an anonymous class ranking. Front-end in React, connected to Firebase; course project.</p>
+                        <p class="links"><a href="Projects/TedE.html">Details</a> <a href="https://tede-c7e37.web.app" target="_blank" rel="noopener">Live site</a></p>
+                    </div>
+                </li>
+                <li class="row">
+                    <span class="date">Aug &ndash; Oct 2025</span>
+                    <div>
+                        <h3>BrainFit</h3>
+                        <p>Mobile brain-training app with memory and thinking games, built in React Native (Expo) with Google Sheets as the backend; team of 5.</p>
+                        <p class="links"><a href="Projects/BrainFit.html">Details</a> <a href="https://github.com/KhaNomThai/BrainFit" target="_blank" rel="noopener">Source</a></p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <section class="section" id="experience">
+            <h2 class="section-label">Experience</h2>
+            <ul class="rows">
+                <li class="row">
+                    <span class="date">Jun &ndash; Jul 2026</span>
+                    <div>
+                        <h3>Summer Intern, Software and IT</h3>
+                        <p class="sub">Toyota Motor Thailand &middot; Plant Administration, Gateway Plant, Chachoengsao</p>
+                        <ul>
+                            <li>Built and presented a retrieval-augmented LLM prototype for maintenance technicians, from data pipeline to working demo, with guidance from a mentor (<a href="#maintenance">Maintenance AI Chatbot</a>).</li>
+                            <li>Measured answer quality with a retrieval and answer test set, and ran CI on every push.</li>
+                            <li>Supervisor evaluation: &ldquo;very good&rdquo; on adaptability, following rules and responsibility; &ldquo;good&rdquo; on the other eight criteria.</li>
+                        </ul>
+                        <div class="photo-strip">
+                            <div class="photo-slot">internship photo 1<br>(waiting for your photo)</div>
+                            <div class="photo-slot">internship photo 2</div>
+                            <div class="photo-slot">internship photo 3</div>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <section class="section" id="activities">
+            <h2 class="section-label">Activities</h2>
+            <ul class="rows">
+                <li class="row">
+                    <span class="date">Dec 5&ndash;6, 2025</span>
+                    <div>
+                        <h3>Inam Cafe &amp; Bar, metaverse scene</h3>
+                        <p class="sub">Metaverse developer and 3D modeler, SWU Metaverse</p>
+                        <p>Modeled the cafeteria zone of a real cafe in Blender for a web-based metaverse. <a href="Activities/activity-inam.html">Photos</a></p>
+                    </div>
+                </li>
+                <li class="row">
+                    <span class="date">Sep 3&ndash;4, 2025</span>
+                    <div>
+                        <h3>WUNCA 45th conference</h3>
+                        <p class="sub">Booth assistant, SWU Metaverse</p>
+                        <p>Demonstrated the university&rsquo;s metaverse work to conference visitors. <a href="Activities/activity-wunca.html">Photos</a></p>
+                    </div>
+                </li>
+                <li class="row">
+                    <span class="date">Aug 16&ndash;17, 2025</span>
+                    <div>
+                        <h3>Metaverse workshop for a nursing college</h3>
+                        <p class="sub">Assistant instructor</p>
+                        <p>Taught nursing students and staff to build 3D classroom models in Blender. <a href="Activities/activity-Nursing.html">Photos</a></p>
+                    </div>
+                </li>
+                <li class="row">
+                    <span class="date">Aug 13 &amp; 14, 2025</span>
+                    <div>
+                        <h3>CPE Family Connection</h3>
+                        <p class="sub">Head of the welfare team</p>
+                        <p>Led the team that handled food, drinks and attendee needs for the department event. <a href="Activities/activity-cpe.html">Photos</a></p>
+                    </div>
+                </li>
+                <li class="row">
+                    <span class="date">Aug 11&ndash;14, 2025</span>
+                    <div>
+                        <h3>SCI POWER for Future Thailand (MHESI fair)</h3>
+                        <p class="sub">Exhibition assistant, SWU Metaverse</p>
+                        <p>Represented the university&rsquo;s metaverse booth at a national science fair. <a href="Activities/activity-sci.html">Photos</a></p>
+                    </div>
+                </li>
+                <li class="row">
+                    <span class="date">Jul 24&ndash;25, 2025</span>
+                    <div>
+                        <h3>Engineering freshmen orientation</h3>
+                        <p class="sub">Venue team committee</p>
+                        <p>Set up the venue and stage for the faculty&rsquo;s welcome event. <a href="Activities/activity-freshman.html">Photos</a></p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <section class="section" id="skills">
+            <h2 class="section-label">Skills</h2>
+            <dl class="skills">
+                <dt>Languages</dt><dd>Python, TypeScript, JavaScript, C</dd>
+                <dt>AI and ML</dt><dd>RAG (ChromaDB, Qdrant), LLM APIs, Ollama and vLLM, XGBoost, SHAP, scikit-learn, AI coding agents</dd>
+                <dt>Web and backend</dt><dd>React, React Native (Expo), FastAPI, Flask, Streamlit, Node.js</dd>
+                <dt>Tools and testing</dt><dd>Git, GitHub Actions, Docker, pytest, Vitest</dd>
+                <dt>Design</dt><dd>Blender, Figma, Photoshop, Premiere Pro</dd>
+            </dl>
+        </section>
+
+        <section class="section" id="education">
+            <h2 class="section-label">Education</h2>
+            <ul class="rows">
+                <li class="row">
+                    <span class="date">Class of 2027</span>
+                    <div>
+                        <h3>B.Eng. Computer Engineering, Srinakharinwirot University</h3>
+                        <p>GPA 3.27 overall; 3.84 in the most recent semester. English: SWUSET B2.</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <section class="section contact" id="contact">
+            <h2 class="section-label">Contact</h2>
+            <p>The best way to reach me is email: <a href="mailto:prem25.sorawit@gmail.com">prem25.sorawit@gmail.com</a>. The code for every project above is on <a href="https://github.com/solicwe">GitHub</a>.</p>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <span>&copy; 2026 Sorawit Padungkul</span>
+            <span><a href="mailto:prem25.sorawit@gmail.com">prem25.sorawit@gmail.com</a> &middot; <a href="https://github.com/solicwe">github.com/solicwe</a></span>
         </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <p>&copy; 2026 Sorawit Padungkul &middot; <a href="https://github.com/solicwe/PORTFOLIO">Source of this site</a></p>
     </footer>
-
-    <!-- Scripts -->
-    <script src="js/script.js"></script>
 </body>
 </html>
