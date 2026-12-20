@@ -17,8 +17,8 @@ The places:
 ## Facts to keep the same everywhere
 
 - GPA 3.30 overall, 3.42 in the latest semester (2/2568). English: SWUSET B2.
-- TedE: team of 2, my part the front end (not the grade calculations). BrainFit: team of 5, game screens. SmartBrix: team of 5, AI developer; I wrote the
-  whole app myself (owner, 20 Dec 2026).
+- TedE: team of 2, my part the front end (not the grade calculations). BrainFit: team of 5, game screens. SmartBrix: team of 5, AI developer. I wrote the whole app,
+  but do not write that on the site or resume: it reads as overclaiming (owner, 20 Dec 2026).
   SepsisLens: team of 2; I pulled the ICU data and built the screens, my teammate built the model. The idea
   credit is left out on purpose (owner, 20 Dec 2026). The resume shows no team or role column (owner, 20 Dec 2026).
 - Skills list only what the public repos show. Nothing that comes only from private repos: no Qdrant,
