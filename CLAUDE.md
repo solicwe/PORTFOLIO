@@ -8,15 +8,15 @@ every place that shows it in the same task, and list in the reply which places w
 The places:
 
 1. This site: `index.html` and the detail pages in `Projects/`, `Experience/`, `Activities/`, and `README.md`.
-2. The resume PDF (one page, A4, photo top right, no middle dots, no per-project links).
-3. The resume docs in Claude Docs: "Resume v3" (one page) and "Resume v2" (long version).
-4. The GitHub profile README (repo `solicwe/solicwe`).
-5. The README of the project the change is about (for example `solicwe/TedE`).
+2. The resume: one PDF only, one page A4, photo top right, no middle dots, no per-project links, no summary at
+   the top. Older resume versions were thrown away; do not bring them back.
+3. The GitHub profile README (repo `solicwe/solicwe`).
+4. The README of the project the change is about (for example `solicwe/TedE`).
 
 ## Facts to keep the same everywhere
 
 - GPA 3.30 overall, 3.42 in the latest semester (2/2568). English: SWUSET B2.
-- TedE: team of 2, my part the front end. BrainFit: team of 5, game screens. SmartBrix: team of 5, AI developer.
+- TedE: team of 2, my part the front end (not the grade calculations). BrainFit: team of 5, game screens. SmartBrix: team of 5, AI developer.
   SepsisLens: team of 2.
 - Skills list only what the public repos show. Nothing that comes only from private repos: no Qdrant,
   Docker, Node.js, Flask.
