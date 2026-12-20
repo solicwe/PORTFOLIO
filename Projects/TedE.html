@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TedE grade calculator &middot; Sorawit Padungkul</title>
+    <title>TedE grade calculator | Sorawit Padungkul</title>
     <meta name="description" content="Web app that calculates GPA, shows progress by term and ranks students anonymously.">
     <meta name="author" content="Sorawit Padungkul">
     <link rel="icon" type="image/png" href="../pictures/favicon.png?v=2">
@@ -11,9 +11,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../css/style.css?v=2026-12-19">
+    <link rel="stylesheet" href="../css/style.css?v=2026-12-19d">
 </head>
-<body>
+<body ontouchstart="">
     <header class="site-header">
         <div class="wrap">
             <a href="../index.html" class="site-name">Sorawit Padungkul</a>
@@ -23,7 +23,7 @@
 
     <main class="wrap">
         <article class="page">
-            <a href="../index.html#earlier" class="back">&larr; All projects</a>
+            <a href="../index.html#earlier" class="back">Earlier projects</a>
             <h1>TedE grade calculator</h1>
             <p class="lead">Web app that calculates GPA, shows progress by term and ranks students anonymously.</p>
             <dl class="meta">
@@ -44,8 +44,18 @@
                 <li>Designed and built the front end in React</li>
                 <li>Wrote the weighted-grade and ranking calculations</li>
                 <li>Connected the front end to the Firebase backend so grades and rankings show correctly</li>
+                <li>Later made a public demo version that runs in the browser on sample data, with a GPA chart, an anonymous leaderboard and bug fixes</li>
             </ul>
-            <p class="links"><a href="https://tede-c7e37.web.app" target="_blank" rel="noopener">Live site</a> <a href="https://github.com/BEMO-Panu/CPE204" target="_blank" rel="noopener">Source</a></p>
+            <h2>Screens</h2>
+            <div class="shots wide">
+                <figure><a href="../pictures/screens/tede/gpax.jpg"><img src="../pictures/screens/tede/gpax.jpg" alt="GPAX overview: GPA per term in a chart and a table" loading="lazy"></a><figcaption>GPAX overview: GPA per term in a chart and a table</figcaption></figure>
+                <figure><a href="../pictures/screens/tede/gpa.jpg"><img src="../pictures/screens/tede/gpa.jpg" alt="GPA calculator: pick courses and grades, the GPA updates as you go" loading="lazy"></a><figcaption>GPA calculator: pick courses and grades, the GPA updates as you go</figcaption></figure>
+                <figure><a href="../pictures/screens/tede/leaderboard.jpg"><img src="../pictures/screens/tede/leaderboard.jpg" alt="Anonymous leaderboard, filtered by faculty, department and year" loading="lazy"></a><figcaption>Anonymous leaderboard, filtered by faculty, department and year</figcaption></figure>
+                <figure><a href="../pictures/screens/tede/files.jpg"><img src="../pictures/screens/tede/files.jpg" alt="Transcript, grouped by year and term" loading="lazy"></a><figcaption>Transcript, grouped by year and term</figcaption></figure>
+                <figure><a href="../pictures/screens/tede/dashboard.jpg"><img src="../pictures/screens/tede/dashboard.jpg" alt="Dashboard with the profile and the tools" loading="lazy"></a><figcaption>Dashboard with the profile and the tools</figcaption></figure>
+                <figure><a href="../pictures/screens/tede/login.jpg"><img src="../pictures/screens/tede/login.jpg" alt="Sign-in page of the demo, with the sample account" loading="lazy"></a><figcaption>Sign-in page of the demo, with the sample account</figcaption></figure>
+            </div>
+            <p class="links"><a href="https://solicwe.github.io/TedE/" target="_blank" rel="noopener">Live demo</a> <a href="https://github.com/solicwe/TedE" target="_blank" rel="noopener">Source</a> <a href="https://tede-c7e37.web.app" target="_blank" rel="noopener">Original site</a> <a href="https://github.com/BEMO-Panu/CPE204" target="_blank" rel="noopener">Original team repo</a></p>
         </article>
 
     </main>
@@ -53,7 +63,7 @@
     <footer class="site-footer">
         <div class="wrap">
             <span>&copy; 2026 Sorawit Padungkul</span>
-            <span><a href="mailto:prem25.sorawit@gmail.com">prem25.sorawit@gmail.com</a> &middot; <a href="https://github.com/solicwe">github.com/solicwe</a></span>
+            <span class="footer-links"><a href="mailto:prem25.sorawit@gmail.com">prem25.sorawit@gmail.com</a> <a href="https://github.com/solicwe">github.com/solicwe</a></span>
         </div>
     </footer>
 </body>

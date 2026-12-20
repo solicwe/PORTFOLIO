@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warhammer Warband | Sorawit Padungkul</title>
+    <meta name="description" content="The Warhammer 40,000 tabletop war game, playable on a phone against a computer opponent.">
+    <meta name="author" content="Sorawit Padungkul">
+    <link rel="icon" type="image/png" href="../pictures/favicon.png?v=2">
+    <link rel="apple-touch-icon" href="../pictures/favicon.png?v=2">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css?v=2026-12-19d">
+</head>
+<body ontouchstart="">
+    <header class="site-header">
+        <div class="wrap">
+            <a href="../index.html" class="site-name">Sorawit Padungkul</a>
+            <nav aria-label="Main"><ul class="site-nav"><li><a href="../index.html#work">Work</a></li><li><a href="../index.html#experience">Experience</a></li><li><a href="../index.html#activities">Activities</a></li><li><a href="../index.html#contact">Contact</a></li></ul></nav>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <article class="page">
+            <a href="../index.html#work" class="back">All work</a>
+            <h1>Warhammer Warband</h1>
+            <p class="lead">The Warhammer 40,000 tabletop war game, playable on a phone against a computer opponent.</p>
+            <dl class="meta">
+                <div><dt>Date</dt><dd>Oct 2026 &ndash; now</dd></div>
+                <div><dt>Stack</dt><dd>TypeScript, React 19, Vite, Vitest</dd></div>
+            </dl>
+            <img class="hero" src="../pictures/work/warhammer.jpg" alt="Warhammer Warband on a phone: army list, battle board and Damage Lab" width="960" height="600">
+            <h2>What it does</h2>
+            <p>Warhammer 40,000 is a tabletop war game: players build armies of miniature models and fight on a table, rolling dice and checking a thick rulebook for every move and attack.</p>
+            <p>This project puts the whole game on a phone, so it can be learned and played without models, a table or a second player. You choose one of 23 factions, build an army within a points limit, and play a full battle against a computer opponent from Easy to Expert while the app applies the rules and rolls the dice. A battle can be replayed move by move, the app can keep score beside a real table game, and a Damage Lab runs an attack 100 times to show the damage to expect.</p>
+            <h2>How it works</h2>
+            <p>Layers that depend one way only: screens, bot, faction rules, rules engine, game engine; a test checks it. Rules are stored as data, so most new rules need no new code. Dice are seeded, so every battle replays exactly; the bot runs in a Web Worker. No server.</p>
+            <h2>Result</h2>
+            <p>About 72,000 lines of TypeScript, 1,203 tests in CI, deployed to GitHub Pages on every push.</p>
+            <h2>Screens</h2>
+            <div class="shots phone">
+                <figure><a href="../pictures/screens/warhammer/home.jpg"><img src="../pictures/screens/warhammer/home.jpg" alt="Your armies" loading="lazy"></a><figcaption>Your armies</figcaption></figure>
+                <figure><a href="../pictures/screens/warhammer/builder.jpg"><img src="../pictures/screens/warhammer/builder.jpg" alt="Army builder" loading="lazy"></a><figcaption>Army builder</figcaption></figure>
+                <figure><a href="../pictures/screens/warhammer/setup.jpg"><img src="../pictures/screens/warhammer/setup.jpg" alt="Battle setup against the bot" loading="lazy"></a><figcaption>Battle setup against the bot</figcaption></figure>
+                <figure><a href="../pictures/screens/warhammer/battle.jpg"><img src="../pictures/screens/warhammer/battle.jpg" alt="Battle board, movement phase" loading="lazy"></a><figcaption>Battle board, movement phase</figcaption></figure>
+                <figure><a href="../pictures/screens/warhammer/replay.jpg"><img src="../pictures/screens/warhammer/replay.jpg" alt="Replay, step by step" loading="lazy"></a><figcaption>Replay, step by step</figcaption></figure>
+                <figure><a href="../pictures/screens/warhammer/result.jpg"><img src="../pictures/screens/warhammer/result.jpg" alt="Result and score" loading="lazy"></a><figcaption>Result and score</figcaption></figure>
+                <figure><a href="../pictures/screens/warhammer/tabletop.jpg"><img src="../pictures/screens/warhammer/tabletop.jpg" alt="Scoring a game on a real table" loading="lazy"></a><figcaption>Scoring a game on a real table</figcaption></figure>
+                <figure><a href="../pictures/screens/warhammer/lab.jpg"><img src="../pictures/screens/warhammer/lab.jpg" alt="Damage Lab" loading="lazy"></a><figcaption>Damage Lab</figcaption></figure>
+            </div>
+            <p class="links"><a href="https://solicwe.github.io/Warhammer-Warband/" target="_blank" rel="noopener">Live demo</a> <a href="https://github.com/solicwe/Warhammer-Warband" target="_blank" rel="noopener">Source</a></p>
+        </article>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <span>&copy; 2026 Sorawit Padungkul</span>
+            <span class="footer-links"><a href="mailto:prem25.sorawit@gmail.com">prem25.sorawit@gmail.com</a> <a href="https://github.com/solicwe">github.com/solicwe</a></span>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maintenance AI Chatbot | Sorawit Padungkul</title>
+    <meta name="description" content="Maintenance assistant for factory technicians, built during my internship at Toyota Motor Thailand.">
+    <meta name="author" content="Sorawit Padungkul">
+    <link rel="icon" type="image/png" href="../pictures/favicon.png?v=2">
+    <link rel="apple-touch-icon" href="../pictures/favicon.png?v=2">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css?v=2026-12-19d">
+</head>
+<body ontouchstart="">
+    <header class="site-header">
+        <div class="wrap">
+            <a href="../index.html" class="site-name">Sorawit Padungkul</a>
+            <nav aria-label="Main"><ul class="site-nav"><li><a href="../index.html#work">Work</a></li><li><a href="../index.html#experience">Experience</a></li><li><a href="../index.html#activities">Activities</a></li><li><a href="../index.html#contact">Contact</a></li></ul></nav>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <article class="page">
+            <a href="../index.html#work" class="back">All work</a>
+            <h1>Maintenance AI Chatbot</h1>
+            <p class="lead">Maintenance assistant for factory technicians, built during my internship at Toyota Motor Thailand.</p>
+            <dl class="meta">
+                <div><dt>Date</dt><dd>Jun &ndash; Jul 2026</dd></div>
+                <div><dt>Stack</dt><dd>Python, FastAPI, ChromaDB, LLM, RAG</dd></div>
+            </dl>
+            <img class="hero" src="../pictures/work/maintenance.jpg" alt="Maintenance AI chat: an error code answered with repair steps and manual citations" width="960" height="600">
+            <h2>What it does</h2>
+            <p>When a machine stops on the production line, a technician has to find the fix in long manuals and past repair records, and every minute of searching is lost production time.</p>
+            <p>This assistant answers in a chat instead. The technician types an error code, describes the fault or sends a photo of the machine panel, and gets the repair steps in Thai with the manual pages they came from, so the answer can be checked. A QR code on each machine opens a chat for that machine.</p>
+            <h2>How it works</h2>
+            <p>FastAPI backend. Each question searches the manuals (embeddings in ChromaDB), an error-code table taken from the manuals, and machine data such as parts, stock and repair history in parallel; one streamed answer is composed from the results. Works with any OpenAI-compatible model, hosted or self-hosted.</p>
+            <h2>Result</h2>
+            <p>Presented to the department as a working prototype. CI runs 69 test files, ruff and mypy on every push. The public demo runs on sample data; the repository holds no company data.</p>
+            <h2>Screens</h2>
+            <div class="shots wide">
+                <figure><a href="../pictures/screens/maintenance/chat.jpg"><img src="../pictures/screens/maintenance/chat.jpg" alt="Answer for error code D0001: the cause and the repair steps" loading="lazy"></a><figcaption>Answer for error code D0001: the cause and the repair steps</figcaption></figure>
+                <figure><a href="../pictures/screens/maintenance/parts.jpg"><img src="../pictures/screens/maintenance/parts.jpg" alt="Parts for that machine, with stock and storage location" loading="lazy"></a><figcaption>Parts for that machine, with stock and storage location</figcaption></figure>
+                <figure><a href="../pictures/screens/maintenance/machines.jpg"><img src="../pictures/screens/maintenance/machines.jpg" alt="Machine list with the controller of each machine" loading="lazy"></a><figcaption>Machine list with the controller of each machine</figcaption></figure>
+                <figure><a href="../pictures/screens/maintenance/docs.jpg"><img src="../pictures/screens/maintenance/docs.jpg" alt="Manual library: uploaded PDFs, processing status and tags" loading="lazy"></a><figcaption>Manual library: uploaded PDFs, processing status and tags</figcaption></figure>
+                <figure><a href="../pictures/screens/maintenance/feedback.jpg"><img src="../pictures/screens/maintenance/feedback.jpg" alt="Feedback from technicians on each answer" loading="lazy"></a><figcaption>Feedback from technicians on each answer</figcaption></figure>
+                <figure><a href="../pictures/screens/maintenance/home.jpg"><img src="../pictures/screens/maintenance/home.jpg" alt="Home: what the knowledge base holds" loading="lazy"></a><figcaption>Home: what the knowledge base holds</figcaption></figure>
+            </div>
+            <p class="links"><a href="https://solicwe.github.io/Maintenance-ai-chatbot/" target="_blank" rel="noopener">Live demo</a> <a href="https://github.com/solicwe/Maintenance-ai-chatbot" target="_blank" rel="noopener">Source</a> <a href="https://github.com/solicwe/Maintenance-ai-chatbot/blob/main/ARCHITECTURE.md" target="_blank" rel="noopener">Architecture</a></p>
+        </article>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <span>&copy; 2026 Sorawit Padungkul</span>
+            <span class="footer-links"><a href="mailto:prem25.sorawit@gmail.com">prem25.sorawit@gmail.com</a> <a href="https://github.com/solicwe">github.com/solicwe</a></span>
+        </div>
+    </footer>
+</body>
+</html>

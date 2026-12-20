@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SepsisLens | Sorawit Padungkul</title>
+    <meta name="description" content="Early-warning monitor prototype for sepsis in intensive care.">
+    <meta name="author" content="Sorawit Padungkul">
+    <link rel="icon" type="image/png" href="../pictures/favicon.png?v=2">
+    <link rel="apple-touch-icon" href="../pictures/favicon.png?v=2">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css?v=2026-12-19d">
+</head>
+<body ontouchstart="">
+    <header class="site-header">
+        <div class="wrap">
+            <a href="../index.html" class="site-name">Sorawit Padungkul</a>
+            <nav aria-label="Main"><ul class="site-nav"><li><a href="../index.html#work">Work</a></li><li><a href="../index.html#experience">Experience</a></li><li><a href="../index.html#activities">Activities</a></li><li><a href="../index.html#contact">Contact</a></li></ul></nav>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <article class="page">
+            <a href="../index.html#work" class="back">All work</a>
+            <h1>SepsisLens</h1>
+            <p class="lead">Early-warning monitor prototype for sepsis in intensive care.</p>
+            <dl class="meta">
+                <div><dt>Date</dt><dd>Sep &ndash; Nov 2026</dd></div>
+                <div><dt>Team</dt><dd>We shared the research, data work and code.</dd></div>
+                <div><dt>Stack</dt><dd>Python, XGBoost, SHAP, Streamlit, SQLite</dd></div>
+            </dl>
+            <img class="hero" src="../pictures/work/sepsislens.jpg" alt="SepsisLens ward screen: sepsis risk per bed, vital signs and the alert explanation" width="960" height="600">
+            <h2>What it does</h2>
+            <p>Sepsis is the body&rsquo;s extreme response to an infection. In intensive care it can become life-threatening within hours, so an early warning gives staff time to act.</p>
+            <p>SepsisLens is a prototype of that warning screen: it replays de-identified ICU records hour by hour and shows each bed&rsquo;s sepsis risk and why the model raised it. The standard bedside scores (SIRS, qSOFA and partial SOFA) sit beside the model so staff can compare, and a Thai summary is ready for the shift handover.</p>
+            <h2>How it works</h2>
+            <p>An XGBoost model scores 40 hourly features and TreeSHAP explains every alert. Streamlit interface, SQLite audit log, and a model loads only if its files match the SHA-256 checksums in its manifest. 323 tests in CI.</p>
+            <h2>Result</h2>
+            <p>Hourly AUROC 0.80 on a held-out test split of 8,068 patients. Lower on two other ICU datasets (0.61 and 0.52); the model card reports both. Research prototype, not for clinical use.</p>
+            <h2>Screens</h2>
+            <div class="shots wide">
+                <figure><a href="../pictures/screens/sepsislens/ward.jpg"><img src="../pictures/screens/sepsislens/ward.jpg" alt="Ward view: every bed sorted by risk, with the next step for each" loading="lazy"></a><figcaption>Ward view: every bed sorted by risk, with the next step for each</figcaption></figure>
+                <figure><a href="../pictures/screens/sepsislens/bed.jpg"><img src="../pictures/screens/sepsislens/bed.jpg" alt="Bed detail: vital signs, the rule scores beside the model, and why the alert was raised" loading="lazy"></a><figcaption>Bed detail: vital signs, the rule scores beside the model, and why the alert was raised</figcaption></figure>
+                <figure><a href="../pictures/screens/sepsislens/shock.jpg"><img src="../pictures/screens/sepsislens/shock.jpg" alt="A septic shock alert, with the actions due within the first hour" loading="lazy"></a><figcaption>A septic shock alert, with the actions due within the first hour</figcaption></figure>
+            </div>
+            <p class="links"><a href="https://sepsislens-zfvypsxu5ndedth8zoxhdh.streamlit.app" target="_blank" rel="noopener">Live demo</a> <a href="https://github.com/solicwe/SepsisLens" target="_blank" rel="noopener">Source</a> <a href="https://github.com/solicwe/SepsisLens/blob/main/docs/MODEL_CARD.md" target="_blank" rel="noopener">Model card</a></p>
+        </article>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <span>&copy; 2026 Sorawit Padungkul</span>
+            <span class="footer-links"><a href="mailto:prem25.sorawit@gmail.com">prem25.sorawit@gmail.com</a> <a href="https://github.com/solicwe">github.com/solicwe</a></span>
+        </div>
+    </footer>
+</body>
+</html>
