@@ -15,7 +15,7 @@ I built this site on my own, from the design to the text and the screenshots.
 | Earlier projects | TedE grade calculator and BrainFit, from university courses. |
 | Experience | Summer internship at Toyota Motor Thailand. |
 | Activities | Faculty and department events, and SWU Metaverse workshops and fairs. |
-| Skills, Education, Contact | Tools I use, my degree, and email and GitHub. |
+| Skills, Education, Contact | Tools I use, my degree, and email, GitHub and the resume (PDF). |
 
 Each project has a "More info" page with what it is for, my part, links and screenshots. The internship and each activity have one too, with photos.
 

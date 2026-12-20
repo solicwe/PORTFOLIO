@@ -8,7 +8,8 @@ every place that shows it in the same task, and list in the reply which places w
 The places:
 
 1. This site: `index.html` and the detail pages in `Projects/`, `Experience/`, `Activities/`, and `README.md`.
-2. The resume: one PDF only, one general version for every kind of job (software, AI, product owner, project
+2. The resume: one PDF only, also served on this site as `Sorawit-Padungkul-Resume.pdf` (linked from the
+   intro and Contact; replace that file whenever the resume changes), one general version for every kind of job (software, AI, product owner, project
    manager), one page A4, photo top right, a short profile under the contacts (what I have done, not what I
    want), no middle dots, no per-project links. Older versions were thrown away; do not bring them back.
 3. The GitHub profile README (repo `solicwe/solicwe`).
