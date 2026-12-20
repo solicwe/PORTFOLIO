@@ -79,8 +79,8 @@ strong { color: var(--ink); font-weight: 600; }
 }
 .intro-links a:first-child { background: var(--blue); color: var(--white); }
 .intro-links a:first-child:hover { background: var(--blue-dark); border-color: var(--blue-dark); }
-.intro-links a:last-child { background: var(--white); }
-.intro-links a:last-child:hover { background: #eff6ff; }
+.intro-links a:not(:first-child) { background: var(--white); }
+.intro-links a:not(:first-child):hover { background: #eff6ff; }
 .intro-links a:active { transform: scale(0.97); }
 
 /* --- Sections --- */
