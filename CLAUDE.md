@@ -23,9 +23,12 @@ The places:
   but do not write that on the site or resume: it reads as overclaiming (owner, 20 Dec 2026).
   SepsisLens: team of 2; I pulled the ICU data and built the screens, my teammate built the model. The idea
   credit is left out on purpose (owner, 20 Dec 2026).
-- AI for Future Workforce Competition 2026 (True and Google, Dec 2026): team of 3, Top 10, did not go further and
-  no rank number was given, so write only "Top 10", never "won" or a rank. An idea pitch, no software built.
-  Recall and false-alarm figures on the slides are targets, not results.
+- AI for Future Workforce Competition 2026 (True and Google, Dec 2026): the idea is Signal Guard, always shown
+  with the competition name. Team of 3, an idea pitch with no software. Track 3, Community and Society: one of 10
+  finalist teams, did not take first place, no rank given, so never write "won" or a rank. Recall and false-alarm
+  figures on the slides are targets, not results.
+- Toyota: the TBP analysis was the owner's own work. No company figures (breakdown counts, times, line names,
+  screenshots with staff names) on the site or resume; the root cause in words is cleared (owner, 23 Dec 2026).
 - Skills list only what the public repos show. Nothing that comes only from private repos: no Qdrant,
   Docker, Node.js, Flask.
 

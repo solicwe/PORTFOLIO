@@ -13,7 +13,7 @@ I built this site on my own, from the design to the text and the screenshots.
 | Summary | Who I am, what I like to work on and the kind of work I am looking for. |
 | Work | Main projects: SepsisLens, Maintenance AI Chatbot, Warhammer Warband and SmartBrix. |
 | Earlier projects | TedE grade calculator and BrainFit, from university courses. |
-| Experience | A Top 10 team in AI for Future Workforce Competition 2026, and my summer internship at Toyota Motor Thailand. |
+| Experience | Signal Guard, a finalist idea in AI for Future Workforce Competition 2026, and my summer internship at Toyota Motor Thailand. |
 | Activities | Faculty and department events, and SWU Metaverse workshops and fairs. |
 | Skills, Education, Contact | Tools I use, my degree, and email, GitHub and the resume. |
 
