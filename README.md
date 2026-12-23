@@ -13,11 +13,11 @@ I built this site on my own, from the design to the text and the screenshots.
 | Summary | Who I am, what I like to work on and the kind of work I am looking for. |
 | Work | Main projects: SepsisLens, Maintenance AI Chatbot, Warhammer Warband and SmartBrix. |
 | Earlier projects | TedE grade calculator and BrainFit, from university courses. |
-| Experience | Summer internship at Toyota Motor Thailand. |
+| Experience | A Top 10 team in AI for Future Workforce Competition 2026, and my summer internship at Toyota Motor Thailand. |
 | Activities | Faculty and department events, and SWU Metaverse workshops and fairs. |
 | Skills, Education, Contact | Tools I use, my degree, and email, GitHub and the resume. |
 
-Each project has a "More info" page with what it is for, my part, links and screenshots. The internship and each activity have one too, with photos.
+Each project has a "More info" page with what it is for, my part, links and screenshots. The competition, the internship and each activity have one too, with photos.
 
 ## How it is built
 
@@ -30,7 +30,7 @@ Each project has a "More info" page with what it is for, my part, links and scre
 ```
 index.html             the main page
 Projects/              one page per project
-Experience/            the internship page
+Experience/            the competition and internship pages
 Activities/            one page per activity
 css/style.css          the styles for every page
 pictures/              photos, project screenshots, profile picture, favicon
