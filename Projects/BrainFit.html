@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../css/style.css?v=2026-12-19d">
+    <link rel="stylesheet" href="../css/style.css?v=2026-12-23a">
 </head>
 <body ontouchstart="">
     <header class="site-header">
@@ -52,14 +52,20 @@
             </ul>
             <h2>Screens</h2>
             <div class="shots phone">
-                <figure><a href="../pictures/screens/brainfit/home.jpg"><img src="../pictures/screens/brainfit/home.jpg" alt="Daily check-in and usage stats" loading="lazy"></a><figcaption>Daily check-in and usage stats</figcaption></figure>
-                <figure><a href="../pictures/screens/brainfit/games.jpg"><img src="../pictures/screens/brainfit/games.jpg" alt="Game menu, grouped by skill" loading="lazy"></a><figcaption>Game menu, grouped by skill</figcaption></figure>
-                <figure><a href="../pictures/screens/brainfit/matching.jpg"><img src="../pictures/screens/brainfit/matching.jpg" alt="Word and emoji matching" loading="lazy"></a><figcaption>Word and emoji matching</figcaption></figure>
-                <figure><a href="../pictures/screens/brainfit/math.jpg"><img src="../pictures/screens/brainfit/math.jpg" alt="Quick math against the clock" loading="lazy"></a><figcaption>Quick math against the clock</figcaption></figure>
-                <figure><a href="../pictures/screens/brainfit/picture.jpg"><img src="../pictures/screens/brainfit/picture.jpg" alt="Picture memory" loading="lazy"></a><figcaption>Picture memory</figcaption></figure>
-                <figure><a href="../pictures/screens/brainfit/6cit.jpg"><img src="../pictures/screens/brainfit/6cit.jpg" alt="6CIT cognitive screening test" loading="lazy"></a><figcaption>6CIT cognitive screening test</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-1"><img src="../pictures/screens/brainfit/home.jpg" alt="Daily check-in and usage stats" loading="lazy"></button><figcaption>Daily check-in and usage stats</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-2"><img src="../pictures/screens/brainfit/games.jpg" alt="Game menu, grouped by skill" loading="lazy"></button><figcaption>Game menu, grouped by skill</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-3"><img src="../pictures/screens/brainfit/matching.jpg" alt="Word and emoji matching" loading="lazy"></button><figcaption>Word and emoji matching</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-4"><img src="../pictures/screens/brainfit/math.jpg" alt="Quick math against the clock" loading="lazy"></button><figcaption>Quick math against the clock</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-5"><img src="../pictures/screens/brainfit/picture.jpg" alt="Picture memory" loading="lazy"></button><figcaption>Picture memory</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-6"><img src="../pictures/screens/brainfit/6cit.jpg" alt="6CIT cognitive screening test" loading="lazy"></button><figcaption>6CIT cognitive screening test</figcaption></figure>
             </div>
             <p class="links"><a href="https://github.com/KhaNomThai/BrainFit" target="_blank" rel="noopener">Source</a></p>
+            <div popover id="photo-1" class="viewer"><button type="button" popovertarget="photo-1" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/brainfit/home.jpg" alt="Daily check-in and usage stats" loading="lazy"></button></div>
+            <div popover id="photo-2" class="viewer"><button type="button" popovertarget="photo-2" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/brainfit/games.jpg" alt="Game menu, grouped by skill" loading="lazy"></button></div>
+            <div popover id="photo-3" class="viewer"><button type="button" popovertarget="photo-3" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/brainfit/matching.jpg" alt="Word and emoji matching" loading="lazy"></button></div>
+            <div popover id="photo-4" class="viewer"><button type="button" popovertarget="photo-4" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/brainfit/math.jpg" alt="Quick math against the clock" loading="lazy"></button></div>
+            <div popover id="photo-5" class="viewer"><button type="button" popovertarget="photo-5" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/brainfit/picture.jpg" alt="Picture memory" loading="lazy"></button></div>
+            <div popover id="photo-6" class="viewer"><button type="button" popovertarget="photo-6" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/brainfit/6cit.jpg" alt="6CIT cognitive screening test" loading="lazy"></button></div>
         </article>
 
     </main>

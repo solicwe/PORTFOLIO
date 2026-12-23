@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../css/style.css?v=2026-12-19d">
+    <link rel="stylesheet" href="../css/style.css?v=2026-12-23a">
 </head>
 <body ontouchstart="">
     <header class="site-header">
@@ -40,14 +40,20 @@
             <p>Presented to the department as a working prototype. CI runs 69 test files, ruff and mypy on every push. The public demo runs on sample data; the repository holds no company data.</p>
             <h2>Screens</h2>
             <div class="shots wide">
-                <figure><a href="../pictures/screens/maintenance/chat.jpg"><img src="../pictures/screens/maintenance/chat.jpg" alt="Answer for error code D0001: the cause and the repair steps" loading="lazy"></a><figcaption>Answer for error code D0001: the cause and the repair steps</figcaption></figure>
-                <figure><a href="../pictures/screens/maintenance/parts.jpg"><img src="../pictures/screens/maintenance/parts.jpg" alt="Parts for that machine, with stock and storage location" loading="lazy"></a><figcaption>Parts for that machine, with stock and storage location</figcaption></figure>
-                <figure><a href="../pictures/screens/maintenance/machines.jpg"><img src="../pictures/screens/maintenance/machines.jpg" alt="Machine list with the controller of each machine" loading="lazy"></a><figcaption>Machine list with the controller of each machine</figcaption></figure>
-                <figure><a href="../pictures/screens/maintenance/docs.jpg"><img src="../pictures/screens/maintenance/docs.jpg" alt="Manual library: uploaded PDFs, processing status and tags" loading="lazy"></a><figcaption>Manual library: uploaded PDFs, processing status and tags</figcaption></figure>
-                <figure><a href="../pictures/screens/maintenance/feedback.jpg"><img src="../pictures/screens/maintenance/feedback.jpg" alt="Feedback from technicians on each answer" loading="lazy"></a><figcaption>Feedback from technicians on each answer</figcaption></figure>
-                <figure><a href="../pictures/screens/maintenance/home.jpg"><img src="../pictures/screens/maintenance/home.jpg" alt="Home: what the knowledge base holds" loading="lazy"></a><figcaption>Home: what the knowledge base holds</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-1"><img src="../pictures/screens/maintenance/chat.jpg" alt="Answer for error code D0001: the cause and the repair steps" loading="lazy"></button><figcaption>Answer for error code D0001: the cause and the repair steps</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-2"><img src="../pictures/screens/maintenance/parts.jpg" alt="Parts for that machine, with stock and storage location" loading="lazy"></button><figcaption>Parts for that machine, with stock and storage location</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-3"><img src="../pictures/screens/maintenance/machines.jpg" alt="Machine list with the controller of each machine" loading="lazy"></button><figcaption>Machine list with the controller of each machine</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-4"><img src="../pictures/screens/maintenance/docs.jpg" alt="Manual library: uploaded PDFs, processing status and tags" loading="lazy"></button><figcaption>Manual library: uploaded PDFs, processing status and tags</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-5"><img src="../pictures/screens/maintenance/feedback.jpg" alt="Feedback from technicians on each answer" loading="lazy"></button><figcaption>Feedback from technicians on each answer</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-6"><img src="../pictures/screens/maintenance/home.jpg" alt="Home: what the knowledge base holds" loading="lazy"></button><figcaption>Home: what the knowledge base holds</figcaption></figure>
             </div>
             <p class="links"><a href="https://solicwe.github.io/Maintenance-ai-chatbot/" target="_blank" rel="noopener">Live demo</a> <a href="https://github.com/solicwe/Maintenance-ai-chatbot" target="_blank" rel="noopener">Source</a> <a href="https://github.com/solicwe/Maintenance-ai-chatbot/blob/main/ARCHITECTURE.md" target="_blank" rel="noopener">Architecture</a></p>
+            <div popover id="photo-1" class="viewer"><button type="button" popovertarget="photo-1" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/maintenance/chat.jpg" alt="Answer for error code D0001: the cause and the repair steps" loading="lazy"></button></div>
+            <div popover id="photo-2" class="viewer"><button type="button" popovertarget="photo-2" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/maintenance/parts.jpg" alt="Parts for that machine, with stock and storage location" loading="lazy"></button></div>
+            <div popover id="photo-3" class="viewer"><button type="button" popovertarget="photo-3" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/maintenance/machines.jpg" alt="Machine list with the controller of each machine" loading="lazy"></button></div>
+            <div popover id="photo-4" class="viewer"><button type="button" popovertarget="photo-4" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/maintenance/docs.jpg" alt="Manual library: uploaded PDFs, processing status and tags" loading="lazy"></button></div>
+            <div popover id="photo-5" class="viewer"><button type="button" popovertarget="photo-5" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/maintenance/feedback.jpg" alt="Feedback from technicians on each answer" loading="lazy"></button></div>
+            <div popover id="photo-6" class="viewer"><button type="button" popovertarget="photo-6" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/maintenance/home.jpg" alt="Home: what the knowledge base holds" loading="lazy"></button></div>
         </article>
 
     </main>

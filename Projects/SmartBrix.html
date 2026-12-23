@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../css/style.css?v=2026-12-19d">
+    <link rel="stylesheet" href="../css/style.css?v=2026-12-23a">
 </head>
 <body ontouchstart="">
     <header class="site-header">
@@ -39,15 +39,22 @@
             <p>React and TypeScript on Vite with no server: data stays in the browser. Passwords are hashed with PBKDF2 and sign-in locks after 5 failed tries. Device commands are simulated until an ESP32 is connected. 60 Vitest tests; GitHub Actions builds and deploys every push.</p>
             <h2>Screens</h2>
             <div class="shots phone">
-                <figure><a href="../pictures/screens/smartbrix/home.jpg"><img src="../pictures/screens/smartbrix/home.jpg" alt="Farm home with alerts and the farm assistant" loading="lazy"></a><figcaption>Farm home with alerts and the farm assistant</figcaption></figure>
-                <figure><a href="../pictures/screens/smartbrix/features.jpg"><img src="../pictures/screens/smartbrix/features.jpg" alt="All features" loading="lazy"></a><figcaption>All features</figcaption></figure>
-                <figure><a href="../pictures/screens/smartbrix/pot.jpg"><img src="../pictures/screens/smartbrix/pot.jpg" alt="Pot detail: device controls, stress and Brix" loading="lazy"></a><figcaption>Pot detail: device controls, stress and Brix</figcaption></figure>
-                <figure><a href="../pictures/screens/smartbrix/market.jpg"><img src="../pictures/screens/smartbrix/market.jpg" alt="Recipe marketplace" loading="lazy"></a><figcaption>Recipe marketplace</figcaption></figure>
-                <figure><a href="../pictures/screens/smartbrix/recipe.jpg"><img src="../pictures/screens/smartbrix/recipe.jpg" alt="Recipe page with reviews" loading="lazy"></a><figcaption>Recipe page with reviews</figcaption></figure>
-                <figure><a href="../pictures/screens/smartbrix/seller.jpg"><img src="../pictures/screens/smartbrix/seller.jpg" alt="Recipe Studio for sellers" loading="lazy"></a><figcaption>Recipe Studio for sellers</figcaption></figure>
-                <figure><a href="../pictures/screens/smartbrix/devices.jpg"><img src="../pictures/screens/smartbrix/devices.jpg" alt="Devices and battery levels" loading="lazy"></a><figcaption>Devices and battery levels</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-1"><img src="../pictures/screens/smartbrix/home.jpg" alt="Farm home with alerts and the farm assistant" loading="lazy"></button><figcaption>Farm home with alerts and the farm assistant</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-2"><img src="../pictures/screens/smartbrix/features.jpg" alt="All features" loading="lazy"></button><figcaption>All features</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-3"><img src="../pictures/screens/smartbrix/pot.jpg" alt="Pot detail: device controls, stress and Brix" loading="lazy"></button><figcaption>Pot detail: device controls, stress and Brix</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-4"><img src="../pictures/screens/smartbrix/market.jpg" alt="Recipe marketplace" loading="lazy"></button><figcaption>Recipe marketplace</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-5"><img src="../pictures/screens/smartbrix/recipe.jpg" alt="Recipe page with reviews" loading="lazy"></button><figcaption>Recipe page with reviews</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-6"><img src="../pictures/screens/smartbrix/seller.jpg" alt="Recipe Studio for sellers" loading="lazy"></button><figcaption>Recipe Studio for sellers</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-7"><img src="../pictures/screens/smartbrix/devices.jpg" alt="Devices and battery levels" loading="lazy"></button><figcaption>Devices and battery levels</figcaption></figure>
             </div>
             <p class="links"><a href="https://solicwe.github.io/SmartBRIX/" target="_blank" rel="noopener">Live demo</a> <a href="https://github.com/solicwe/SmartBRIX" target="_blank" rel="noopener">Source</a></p>
+            <div popover id="photo-1" class="viewer"><button type="button" popovertarget="photo-1" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/smartbrix/home.jpg" alt="Farm home with alerts and the farm assistant" loading="lazy"></button></div>
+            <div popover id="photo-2" class="viewer"><button type="button" popovertarget="photo-2" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/smartbrix/features.jpg" alt="All features" loading="lazy"></button></div>
+            <div popover id="photo-3" class="viewer"><button type="button" popovertarget="photo-3" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/smartbrix/pot.jpg" alt="Pot detail: device controls, stress and Brix" loading="lazy"></button></div>
+            <div popover id="photo-4" class="viewer"><button type="button" popovertarget="photo-4" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/smartbrix/market.jpg" alt="Recipe marketplace" loading="lazy"></button></div>
+            <div popover id="photo-5" class="viewer"><button type="button" popovertarget="photo-5" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/smartbrix/recipe.jpg" alt="Recipe page with reviews" loading="lazy"></button></div>
+            <div popover id="photo-6" class="viewer"><button type="button" popovertarget="photo-6" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/smartbrix/seller.jpg" alt="Recipe Studio for sellers" loading="lazy"></button></div>
+            <div popover id="photo-7" class="viewer"><button type="button" popovertarget="photo-7" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/smartbrix/devices.jpg" alt="Devices and battery levels" loading="lazy"></button></div>
         </article>
 
     </main>

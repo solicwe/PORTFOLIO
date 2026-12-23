@@ -22,6 +22,7 @@ Each project has a "More info" page with what it is for, my part, links and scre
 ## How it is built
 
 - Plain HTML and CSS, no framework and no JavaScript. Pages load fast and work without a build step.
+- A tapped photo or screenshot opens over the page (the HTML popover attribute) and closes back to where you were.
 - One stylesheet, `css/style.css`, for every page: white cards on a light background, one blue accent.
 - Works on phones and computers. On a computer, cards lift when the pointer is over them; on a phone, they react when pressed. Pages fade into each other when you move between them.
 - Animations turn off for visitors who set their device to reduce motion.

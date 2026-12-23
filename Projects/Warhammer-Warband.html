@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../css/style.css?v=2026-12-19d">
+    <link rel="stylesheet" href="../css/style.css?v=2026-12-23a">
 </head>
 <body ontouchstart="">
     <header class="site-header">
@@ -40,16 +40,24 @@
             <p>About 72,000 lines of TypeScript, 1,203 tests in CI, deployed to GitHub Pages on every push.</p>
             <h2>Screens</h2>
             <div class="shots phone">
-                <figure><a href="../pictures/screens/warhammer/home.jpg"><img src="../pictures/screens/warhammer/home.jpg" alt="Your armies" loading="lazy"></a><figcaption>Your armies</figcaption></figure>
-                <figure><a href="../pictures/screens/warhammer/builder.jpg"><img src="../pictures/screens/warhammer/builder.jpg" alt="Army builder" loading="lazy"></a><figcaption>Army builder</figcaption></figure>
-                <figure><a href="../pictures/screens/warhammer/setup.jpg"><img src="../pictures/screens/warhammer/setup.jpg" alt="Battle setup against the bot" loading="lazy"></a><figcaption>Battle setup against the bot</figcaption></figure>
-                <figure><a href="../pictures/screens/warhammer/battle.jpg"><img src="../pictures/screens/warhammer/battle.jpg" alt="Battle board, movement phase" loading="lazy"></a><figcaption>Battle board, movement phase</figcaption></figure>
-                <figure><a href="../pictures/screens/warhammer/replay.jpg"><img src="../pictures/screens/warhammer/replay.jpg" alt="Replay, step by step" loading="lazy"></a><figcaption>Replay, step by step</figcaption></figure>
-                <figure><a href="../pictures/screens/warhammer/result.jpg"><img src="../pictures/screens/warhammer/result.jpg" alt="Result and score" loading="lazy"></a><figcaption>Result and score</figcaption></figure>
-                <figure><a href="../pictures/screens/warhammer/tabletop.jpg"><img src="../pictures/screens/warhammer/tabletop.jpg" alt="Scoring a game on a real table" loading="lazy"></a><figcaption>Scoring a game on a real table</figcaption></figure>
-                <figure><a href="../pictures/screens/warhammer/lab.jpg"><img src="../pictures/screens/warhammer/lab.jpg" alt="Damage Lab" loading="lazy"></a><figcaption>Damage Lab</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-1"><img src="../pictures/screens/warhammer/home.jpg" alt="Your armies" loading="lazy"></button><figcaption>Your armies</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-2"><img src="../pictures/screens/warhammer/builder.jpg" alt="Army builder" loading="lazy"></button><figcaption>Army builder</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-3"><img src="../pictures/screens/warhammer/setup.jpg" alt="Battle setup against the bot" loading="lazy"></button><figcaption>Battle setup against the bot</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-4"><img src="../pictures/screens/warhammer/battle.jpg" alt="Battle board, movement phase" loading="lazy"></button><figcaption>Battle board, movement phase</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-5"><img src="../pictures/screens/warhammer/replay.jpg" alt="Replay, step by step" loading="lazy"></button><figcaption>Replay, step by step</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-6"><img src="../pictures/screens/warhammer/result.jpg" alt="Result and score" loading="lazy"></button><figcaption>Result and score</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-7"><img src="../pictures/screens/warhammer/tabletop.jpg" alt="Scoring a game on a real table" loading="lazy"></button><figcaption>Scoring a game on a real table</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-8"><img src="../pictures/screens/warhammer/lab.jpg" alt="Damage Lab" loading="lazy"></button><figcaption>Damage Lab</figcaption></figure>
             </div>
             <p class="links"><a href="https://solicwe.github.io/Warhammer-Warband/" target="_blank" rel="noopener">Live demo</a> <a href="https://github.com/solicwe/Warhammer-Warband" target="_blank" rel="noopener">Source</a></p>
+            <div popover id="photo-1" class="viewer"><button type="button" popovertarget="photo-1" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/warhammer/home.jpg" alt="Your armies" loading="lazy"></button></div>
+            <div popover id="photo-2" class="viewer"><button type="button" popovertarget="photo-2" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/warhammer/builder.jpg" alt="Army builder" loading="lazy"></button></div>
+            <div popover id="photo-3" class="viewer"><button type="button" popovertarget="photo-3" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/warhammer/setup.jpg" alt="Battle setup against the bot" loading="lazy"></button></div>
+            <div popover id="photo-4" class="viewer"><button type="button" popovertarget="photo-4" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/warhammer/battle.jpg" alt="Battle board, movement phase" loading="lazy"></button></div>
+            <div popover id="photo-5" class="viewer"><button type="button" popovertarget="photo-5" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/warhammer/replay.jpg" alt="Replay, step by step" loading="lazy"></button></div>
+            <div popover id="photo-6" class="viewer"><button type="button" popovertarget="photo-6" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/warhammer/result.jpg" alt="Result and score" loading="lazy"></button></div>
+            <div popover id="photo-7" class="viewer"><button type="button" popovertarget="photo-7" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/warhammer/tabletop.jpg" alt="Scoring a game on a real table" loading="lazy"></button></div>
+            <div popover id="photo-8" class="viewer"><button type="button" popovertarget="photo-8" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/warhammer/lab.jpg" alt="Damage Lab" loading="lazy"></button></div>
         </article>
 
     </main>

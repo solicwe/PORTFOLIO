@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../css/style.css?v=2026-12-19d">
+    <link rel="stylesheet" href="../css/style.css?v=2026-12-23a">
 </head>
 <body ontouchstart="">
     <header class="site-header">
@@ -41,11 +41,14 @@
             <p>Hourly AUROC 0.80 on a held-out test split of 8,068 patients. Lower on two other ICU datasets (0.61 and 0.52); the model card reports both. Research prototype, not for clinical use.</p>
             <h2>Screens</h2>
             <div class="shots wide">
-                <figure><a href="../pictures/screens/sepsislens/ward.jpg"><img src="../pictures/screens/sepsislens/ward.jpg" alt="Ward view: every bed sorted by risk, with the next step for each" loading="lazy"></a><figcaption>Ward view: every bed sorted by risk, with the next step for each</figcaption></figure>
-                <figure><a href="../pictures/screens/sepsislens/bed.jpg"><img src="../pictures/screens/sepsislens/bed.jpg" alt="Bed detail: vital signs, the rule scores beside the model, and why the alert was raised" loading="lazy"></a><figcaption>Bed detail: vital signs, the rule scores beside the model, and why the alert was raised</figcaption></figure>
-                <figure><a href="../pictures/screens/sepsislens/shock.jpg"><img src="../pictures/screens/sepsislens/shock.jpg" alt="A septic shock alert, with the actions due within the first hour" loading="lazy"></a><figcaption>A septic shock alert, with the actions due within the first hour</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-1"><img src="../pictures/screens/sepsislens/ward.jpg" alt="Ward view: every bed sorted by risk, with the next step for each" loading="lazy"></button><figcaption>Ward view: every bed sorted by risk, with the next step for each</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-2"><img src="../pictures/screens/sepsislens/bed.jpg" alt="Bed detail: vital signs, the rule scores beside the model, and why the alert was raised" loading="lazy"></button><figcaption>Bed detail: vital signs, the rule scores beside the model, and why the alert was raised</figcaption></figure>
+                <figure><button type="button" class="zoom" popovertarget="photo-3"><img src="../pictures/screens/sepsislens/shock.jpg" alt="A septic shock alert, with the actions due within the first hour" loading="lazy"></button><figcaption>A septic shock alert, with the actions due within the first hour</figcaption></figure>
             </div>
             <p class="links"><a href="https://sepsislens-zfvypsxu5ndedth8zoxhdh.streamlit.app" target="_blank" rel="noopener">Live demo</a> <a href="https://github.com/solicwe/SepsisLens" target="_blank" rel="noopener">Source</a> <a href="https://github.com/solicwe/SepsisLens/blob/main/docs/MODEL_CARD.md" target="_blank" rel="noopener">Model card</a></p>
+            <div popover id="photo-1" class="viewer"><button type="button" popovertarget="photo-1" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/sepsislens/ward.jpg" alt="Ward view: every bed sorted by risk, with the next step for each" loading="lazy"></button></div>
+            <div popover id="photo-2" class="viewer"><button type="button" popovertarget="photo-2" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/sepsislens/bed.jpg" alt="Bed detail: vital signs, the rule scores beside the model, and why the alert was raised" loading="lazy"></button></div>
+            <div popover id="photo-3" class="viewer"><button type="button" popovertarget="photo-3" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/screens/sepsislens/shock.jpg" alt="A septic shock alert, with the actions due within the first hour" loading="lazy"></button></div>
         </article>
 
     </main>
