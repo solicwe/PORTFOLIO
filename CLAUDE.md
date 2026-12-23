@@ -8,10 +8,11 @@ every place that shows it in the same task, and list in the reply which places w
 The places:
 
 1. This site: `index.html` and the detail pages in `Projects/`, `Experience/`, `Activities/`, and `README.md`.
-2. The resume: one PDF only, also served on this site as `Sorawit-Padungkul-Resume.pdf` (linked from the
-   intro and Contact; replace that file whenever the resume changes), one general version for every kind of job (software, AI, product owner, project
-   manager), one page A4, photo top right, a short profile under the contacts (what I have done, not what I
-   want), no middle dots, no per-project links. Older versions were thrown away; do not bring them back.
+2. The resume: one PDF on this site, `Sorawit-Padungkul-Resume.pdf` (linked from the intro and Contact;
+   replace that file whenever the resume changes). Harvard college format (owner, 23 Dec 2026): one page A4, no
+   photo, serif, black, centred headings, reverse chronological, no summary paragraph, one line naming the
+   internship sought (Product Owner or Project Manager), no middle dots, no per-project links. A variant made for
+   one employer is not published here. Older versions were thrown away; do not bring them back.
 3. The GitHub profile README (repo `solicwe/solicwe`).
 4. The README of the project the change is about (for example `solicwe/TedE`).
 
@@ -21,7 +22,10 @@ The places:
 - TedE: team of 2, my part the front end (not the grade calculations). BrainFit: team of 5, game screens. SmartBrix: team of 5, AI developer. I wrote the whole app,
   but do not write that on the site or resume: it reads as overclaiming (owner, 20 Dec 2026).
   SepsisLens: team of 2; I pulled the ICU data and built the screens, my teammate built the model. The idea
-  credit is left out on purpose (owner, 20 Dec 2026). The resume shows no team or role column (owner, 20 Dec 2026).
+  credit is left out on purpose (owner, 20 Dec 2026).
+- AI for Future Workforce Competition 2026 (True and Google, Dec 2026): team of 3, Top 10, did not go further and
+  no rank number was given, so write only "Top 10", never "won" or a rank. An idea pitch, no software built.
+  Recall and false-alarm figures on the slides are targets, not results.
 - Skills list only what the public repos show. Nothing that comes only from private repos: no Qdrant,
   Docker, Node.js, Flask.
 
