@@ -10,9 +10,9 @@ The places:
 1. This site: `index.html` and the detail pages in `Projects/`, `Experience/`, `Activities/`, and `README.md`.
 2. The resume: one PDF on this site, `Sorawit-Padungkul-Resume.pdf` (linked from the intro and Contact;
    replace that file whenever the resume changes). Harvard college format (owner, 23 Dec 2026): one page A4, no
-   photo, serif, black, centred headings, reverse chronological, no summary paragraph, one line naming the
-   internship sought (Product Owner or Project Manager), no middle dots, no per-project links. Only this general version
-   is published here.
+   photo, serif, black, centred headings, reverse chronological, no summary paragraph, no middle dots, no
+   per-project links. The published copy, this site and the GitHub profile name no target position (several kinds of
+   role are applied for). Only this general version is published here.
 3. The GitHub profile README (repo `solicwe/solicwe`).
 4. The README of the project the change is about (for example `solicwe/TedE`).
 
