@@ -171,9 +171,17 @@ strong { color: var(--ink); font-weight: 600; }
 .page li { margin-top: 6px; }
 .page > .links { margin-top: 28px; }
 .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 12px; }
-.gallery a { display: block; overflow: hidden; border-radius: 8px; border: 1px solid var(--line); }
+.gallery .zoom { display: block; overflow: hidden; border-radius: 8px; border: 1px solid var(--line); }
 .gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform 0.4s var(--ease); }
 .gallery .tall img { aspect-ratio: 3 / 4; }
+
+/* --- A tapped photo opens over the page (popover, no JavaScript): Close, a tap anywhere or Esc returns --- */
+.zoom { display: block; width: 100%; align-self: start; padding: 0; background: none; font: inherit; cursor: zoom-in; }
+.viewer { display: none; }
+.viewer:popover-open { display: block; position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: rgba(15, 23, 42, 0.95); }
+.viewer button { display: flex; flex-direction: column; align-items: flex-end; gap: 12px; width: 100%; height: 100%; padding: 14px; border: 0; background: none; color: white; font: inherit; cursor: zoom-out; }
+.viewer span { padding: 8px 18px; border: 1px solid rgba(255, 255, 255, 0.6); border-radius: 999px; }
+.viewer img { flex: 1; min-height: 0; width: 100%; object-fit: contain; }
 
 /* --- Mouse: hover effects, only on devices that can hover, so they do not stick after a tap on a phone --- */
 @media (hover: hover) {
@@ -189,12 +197,12 @@ strong { color: var(--ink); font-weight: 600; }
     .more:hover::after, .card:hover .more::after { transform: translateX(4px); }
     .work:hover .work-shot img { transform: scale(1.04); }
     .back:hover::before { transform: translateX(-4px); }
-    .gallery a:hover img { transform: scale(1.04); }
+    .gallery .zoom:hover img { transform: scale(1.04); }
 }
 
 /* --- Touch and click: press feedback on every device --- */
 .card:has(.card-link):active { transform: scale(0.985); background: #f8fafc; border-color: var(--blue-soft); transition-duration: 0.08s; }
-.gallery a:active img { transform: scale(0.98); transition-duration: 0.08s; }
+.gallery .zoom:active img { transform: scale(0.98); transition-duration: 0.08s; }
 .links a:active, .back:active, .site-nav a:active { opacity: 0.6; }
 
 /* --- Page change: a short fade and rise between pages (Chrome, Edge, Safari 18.2+; other browsers just change page) --- */
@@ -245,11 +253,11 @@ strong { color: var(--ink); font-weight: 600; }
 .shots.wide { grid-template-columns: repeat(2, 1fr); }
 .shots.phone { grid-template-columns: repeat(4, 1fr); }
 .shots figure { margin: 0; }
-.shots a { display: block; overflow: hidden; border-radius: 8px; border: 1px solid var(--line); background: var(--white); }
+.shots .zoom { display: block; overflow: hidden; border-radius: 8px; border: 1px solid var(--line); background: var(--white); }
 .shots img { width: 100%; transition: transform 0.4s var(--ease); }
 .shots figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 6px; line-height: 1.4; }
-.shots a:active img { transform: scale(0.98); transition-duration: 0.08s; }
-@media (hover: hover) { .shots a:hover img { transform: scale(1.03); } }
+.shots .zoom:active img { transform: scale(0.98); transition-duration: 0.08s; }
+@media (hover: hover) { .shots .zoom:hover img { transform: scale(1.03); } }
 @media (max-width: 720px) {
     .shots.wide { grid-template-columns: 1fr; }
     .shots.phone { grid-template-columns: repeat(2, 1fr); gap: 12px; }

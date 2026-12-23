@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../css/style.css?v=2026-12-19d">
+    <link rel="stylesheet" href="../css/style.css?v=2026-12-23a">
 </head>
 <body ontouchstart="">
     <header class="site-header">
@@ -40,9 +40,11 @@
             </ul>
             <h2>Photos</h2>
             <div class="gallery">
-                <a href="../pictures/activities/nursing-1.jpg"><img src="../pictures/activities/nursing-1.jpg" alt="Metaverse workshop for a nursing college, photo 1" loading="lazy"></a>
-                <a href="../pictures/activities/nursing-2.jpg" class="tall"><img src="../pictures/activities/nursing-2.jpg" alt="Metaverse workshop for a nursing college, photo 2" loading="lazy"></a>
+                <button type="button" class="zoom" popovertarget="photo-1"><img src="../pictures/activities/nursing-1.jpg" alt="Metaverse workshop for a nursing college, photo 1" loading="lazy"></button>
+                <button type="button" class="zoom tall" popovertarget="photo-2"><img src="../pictures/activities/nursing-2.jpg" alt="Metaverse workshop for a nursing college, photo 2" loading="lazy"></button>
             </div>
+            <div popover id="photo-1" class="viewer"><button type="button" popovertarget="photo-1" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/activities/nursing-1.jpg" alt="Metaverse workshop for a nursing college, photo 1" loading="lazy"></button></div>
+            <div popover id="photo-2" class="viewer"><button type="button" popovertarget="photo-2" popovertargetaction="hide" aria-label="Close photo"><span>Close</span><img src="../pictures/activities/nursing-2.jpg" alt="Metaverse workshop for a nursing college, photo 2" loading="lazy"></button></div>
         </article>
 
     </main>
